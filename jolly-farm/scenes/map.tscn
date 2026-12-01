@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://c87jb10tqa6mt"]
 
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/brackeys-proto-controller/proto_controller/proto_controller.tscn" id="1_4xfga"]
+
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -26,7 +28,8 @@ size = Vector3(30, 1, 30)
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1893454353]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+use_collision = true
 size = Vector3(1, 4, 5)
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=593076696]
-transform = Transform3D(0.17536677, 0.48329628, -0.85771275, 0, 0.8712138, 0.49090374, 0.98450315, -0.0860882, 0.15278195, -5, 10, 0)
+[node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("1_4xfga")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3705916, 0.5000005, -9.697893)
