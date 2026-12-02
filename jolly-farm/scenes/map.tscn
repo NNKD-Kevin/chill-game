@@ -6,10 +6,13 @@
 [ext_resource type="PackedScene" uid="uid://da6yvo51u2nfs" path="res://assets/FarmAnimals_v1.1/DuckWhite.fbx" id="4_be0no"]
 [ext_resource type="PackedScene" uid="uid://471bbv57iwug" path="res://assets/FarmAnimals_v1.1/Pig.fbx" id="5_blm8a"]
 [ext_resource type="PackedScene" uid="uid://t5wydns3ml63" path="res://assets/FarmAnimals_v1.1/SheepWhite.fbx" id="6_mlgqr"]
+[ext_resource type="PackedScene" uid="uid://mtqwofso15tj" path="res://assets/Farm Buildings by Quaternius/FBX/ChickenCoop.fbx" id="7_gw3fx"]
 [ext_resource type="PackedScene" uid="uid://cgad7ck6w1ar4" path="res://assets/Terrain_01.fbx" id="7_wslke"]
 [ext_resource type="PackedScene" uid="uid://4pg5vn2gd7a0" path="res://assets/Farm Buildings by Quaternius/FBX/BigBarn.fbx" id="8_be0no"]
 [ext_resource type="PackedScene" uid="uid://b4warm1n6f0i6" path="res://assets/Farm Buildings by Quaternius/FBX/Fence.fbx" id="9_blm8a"]
 [ext_resource type="PackedScene" uid="uid://bp3oaqgcfu0eu" path="res://assets/Farm Buildings by Quaternius/FBX/TowerWindmill.fbx" id="10_blm8a"]
+[ext_resource type="PackedScene" uid="uid://oy1qrvi0rnlj" path="res://assets/Mud_01.fbx" id="11_mlgqr"]
+[ext_resource type="PackedScene" uid="uid://d13wh888x7xxl" path="res://assets/Tree_04.fbx" id="12_wslke"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -51,8 +54,51 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4961128, 0.50716585, -4.64
 [node name="SheepWhite" parent="." unique_id=2026434680 instance=ExtResource("6_mlgqr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.427443, 0.54780656, -9.498259)
 
-[node name="Fence" parent="." unique_id=216846608 instance=ExtResource("9_blm8a")]
+[node name="Fences" type="CSGCombiner3D" parent="." unique_id=1004540704]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.132993, 0.51082236, -0.51095915)
+
+[node name="Chicken" type="CSGCombiner3D" parent="Fences" unique_id=421394104]
+
+[node name="ChickenCoop" parent="Fences/Chicken" unique_id=1575707560 instance=ExtResource("7_gw3fx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6086545, -0.007856727, 4.672931)
+
+[node name="ChickenCoop2" parent="Fences/Chicken" unique_id=265250905 instance=ExtResource("7_gw3fx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6086545, -0.007856727, 1.7863019)
+
+[node name="Fence" parent="Fences/Chicken" unique_id=216846608 instance=ExtResource("9_blm8a")]
+
+[node name="Fence2" parent="Fences/Chicken" unique_id=1675369628 instance=ExtResource("9_blm8a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.8704152, 0, 2.8613596)
+
+[node name="Fence3" parent="Fences/Chicken" unique_id=300489940 instance=ExtResource("9_blm8a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.8662019, 0, 2.8613596)
+
+[node name="Fence4" parent="Fences/Chicken" unique_id=1127243307 instance=ExtResource("9_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.068534374, 0, 5.7627783)
+
+[node name="Cow" type="CSGCombiner3D" parent="Fences" unique_id=710341190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09229565, -0.26931572)
+
+[node name="Fence5" parent="Fences/Cow" unique_id=915988231 instance=ExtResource("9_blm8a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.8102837, 0, -3.0417662)
+
+[node name="Fence7" parent="Fences/Cow" unique_id=1057595899 instance=ExtResource("9_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8028483, 0, -0.017108202)
+
+[node name="Fence10" parent="Fences/Cow" unique_id=664314977 instance=ExtResource("9_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8028483, 0, -11.6469345)
+
+[node name="Fence11" parent="Fences/Cow" unique_id=1489258266 instance=ExtResource("9_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016901016, -4.7683716e-07, -11.618868)
+
+[node name="Fence8" parent="Fences/Cow" unique_id=1538036139 instance=ExtResource("9_blm8a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.664131, 0, -2.8784)
+
+[node name="Fence9" parent="Fences/Cow" unique_id=797757321 instance=ExtResource("9_blm8a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -8.664131, 0, -8.702349)
+
+[node name="Fence6" parent="Fences/Cow" unique_id=161958543 instance=ExtResource("9_blm8a")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.8102837, 0, -8.785242)
 
 [node name="Terrain" parent="." unique_id=631201260 instance=ExtResource("7_wslke")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.426203, 0.49999976, 6.470887)
@@ -61,4 +107,42 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.426203, 0.49999976, 6.4708
 transform = Transform3D(-0.99497455, 0, -0.10012811, 0, 1, 0, 0.10012811, 0, -0.99497455, 17.050053, 0.50400496, 3.155322)
 
 [node name="TowerWindmill" parent="." unique_id=902740251 instance=ExtResource("10_blm8a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.708489, 0.5335658, -11.400738)
+transform = Transform3D(0.79210716, 0, 0.6103821, 0, 1, 0, -0.6103821, 0, 0.79210716, -49.143852, 0.5335658, -36.23519)
+
+[node name="Muds" type="CSGCombiner3D" parent="." unique_id=1224345960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.56703, 0.505, -3.1482449)
+
+[node name="Mud_01" parent="Muds" unique_id=980813380 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.56541824, 0, 0)
+
+[node name="Mud_02" parent="Muds" unique_id=1004286590 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.56541824, 0, 3.8092918)
+
+[node name="Mud_03" parent="Muds" unique_id=48792946 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.56541824, 0, 7.549919)
+
+[node name="Mud_04" parent="Muds" unique_id=1138127756 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.424038, 0, 7.549919)
+
+[node name="Mud_05" parent="Muds" unique_id=462571621 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.424038, 0, 3.6641045)
+
+[node name="Mud_07" parent="Muds" unique_id=1784447711 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.385336, 0, -0.031199455)
+
+[node name="Mud_08" parent="Muds" unique_id=641572811 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3814373, 0, 3.8999405)
+
+[node name="Mud_09" parent="Muds" unique_id=472441428 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3814373, 0, 7.511631)
+
+[node name="Mud_06" parent="Muds" unique_id=1106033052 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.424038, 0, -0.03320694)
+
+[node name="Trees" type="CSGCombiner3D" parent="." unique_id=1841781855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.360638, 0.50005245, 8.234169)
+
+[node name="Tree_04" parent="Trees" unique_id=1847116322 instance=ExtResource("12_wslke")]
+
+[node name="Tree_05" parent="Trees" unique_id=1662626417 instance=ExtResource("12_wslke")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.269836, -0.21786737, -7.091277)
