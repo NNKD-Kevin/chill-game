@@ -1,7 +1,15 @@
 [gd_scene format=3 uid="uid://c87jb10tqa6mt"]
 
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/brackeys-proto-controller/proto_controller/proto_controller.tscn" id="1_4xfga"]
-[ext_resource type="PackedScene" uid="uid://clxka1as8ask6" path="res://assets/FarmAnimals_v1.1.blend" id="2_paxxb"]
+[ext_resource type="PackedScene" uid="uid://bhfjymyqf6eqx" path="res://assets/FarmAnimals_v1.1/ChickenBrown.fbx" id="2_nakos"]
+[ext_resource type="PackedScene" uid="uid://bxg13r7dwbdgc" path="res://assets/FarmAnimals_v1.1/CowBlW.fbx" id="3_jh32y"]
+[ext_resource type="PackedScene" uid="uid://da6yvo51u2nfs" path="res://assets/FarmAnimals_v1.1/DuckWhite.fbx" id="4_be0no"]
+[ext_resource type="PackedScene" uid="uid://471bbv57iwug" path="res://assets/FarmAnimals_v1.1/Pig.fbx" id="5_blm8a"]
+[ext_resource type="PackedScene" uid="uid://t5wydns3ml63" path="res://assets/FarmAnimals_v1.1/SheepWhite.fbx" id="6_mlgqr"]
+[ext_resource type="PackedScene" uid="uid://cgad7ck6w1ar4" path="res://assets/Terrain_01.fbx" id="7_wslke"]
+[ext_resource type="PackedScene" uid="uid://4pg5vn2gd7a0" path="res://assets/Farm Buildings by Quaternius/FBX/BigBarn.fbx" id="8_be0no"]
+[ext_resource type="PackedScene" uid="uid://b4warm1n6f0i6" path="res://assets/Farm Buildings by Quaternius/FBX/Fence.fbx" id="9_blm8a"]
+[ext_resource type="PackedScene" uid="uid://bp3oaqgcfu0eu" path="res://assets/Farm Buildings by Quaternius/FBX/TowerWindmill.fbx" id="10_blm8a"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -23,19 +31,34 @@ environment = SubResource("Environment_paxxb")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
 shadow_enabled = true
 
-[node name="Floor" type="CSGBox3D" parent="." unique_id=1570157383]
-use_collision = true
-size = Vector3(30, 1, 30)
-
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1893454353]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
-use_collision = true
-size = Vector3(1, 4, 5)
-
 [node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("1_4xfga")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6524673, 0.75018406, 6.6531563)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8726707, 1.0996466, -11.8887005)
 can_sprint = true
 can_freefly = true
 
-[node name="FarmAnimals_v1_1" parent="." unique_id=161200665 instance=ExtResource("2_paxxb")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08484697, 4.507166, 3.2874632)
+[node name="ChickenBrown" parent="." unique_id=167889871 instance=ExtResource("2_nakos")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3612633, 0.5000005, -6.7860374)
+
+[node name="CowBlW" parent="." unique_id=865247300 instance=ExtResource("3_jh32y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0146737, 0.50599563, -8.762493)
+
+[node name="DuckWhite" parent="." unique_id=947527379 instance=ExtResource("4_be0no")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7055383, 0.50362295, -4.285494)
+
+[node name="Pig" parent="." unique_id=228587028 instance=ExtResource("5_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4961128, 0.50716585, -4.645253)
+
+[node name="SheepWhite" parent="." unique_id=2026434680 instance=ExtResource("6_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.427443, 0.54780656, -9.498259)
+
+[node name="Fence" parent="." unique_id=216846608 instance=ExtResource("9_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.132993, 0.51082236, -0.51095915)
+
+[node name="Terrain" parent="." unique_id=631201260 instance=ExtResource("7_wslke")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.426203, 0.49999976, 6.470887)
+
+[node name="BigBarn" parent="." unique_id=1665884484 instance=ExtResource("8_be0no")]
+transform = Transform3D(-0.99497455, 0, -0.10012811, 0, 1, 0, 0.10012811, 0, -0.99497455, 17.050053, 0.50400496, 3.155322)
+
+[node name="TowerWindmill" parent="." unique_id=902740251 instance=ExtResource("10_blm8a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.708489, 0.5335658, -11.400738)
