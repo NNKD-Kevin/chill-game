@@ -32,6 +32,6 @@ use_collision = true
 size = Vector3(1, 4, 5)
 
 [node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("1_4xfga")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3705916, 0.5000005, -9.697893)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6524673, 0.75018406, 6.6531563)
 can_sprint = true
 can_freefly = true
