@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c87jb10tqa6mt"]
 
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/brackeys-proto-controller/proto_controller/proto_controller.tscn" id="1_4xfga"]
+[ext_resource type="PackedScene" uid="uid://clxka1as8ask6" path="res://assets/FarmAnimals_v1.1.blend" id="2_paxxb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -35,3 +36,6 @@ size = Vector3(1, 4, 5)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3705916, 0.5000005, -9.697893)
 can_sprint = true
 can_freefly = true
+
+[node name="FarmAnimals_v1_1" parent="." unique_id=161200665 instance=ExtResource("2_paxxb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08484697, 4.507166, 3.2874632)

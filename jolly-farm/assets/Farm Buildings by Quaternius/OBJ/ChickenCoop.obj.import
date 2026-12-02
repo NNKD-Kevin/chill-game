@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b3mhw2yjk2y6m"
+path="res://.godot/imported/ChickenCoop.obj-b3b92c276910a748669f8b0b97e1bc21.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ChickenCoop.obj-b3b92c276910a748669f8b0b97e1bc21.mesh"]
+
+source_file="res://assets/Farm Buildings by Quaternius/OBJ/ChickenCoop.obj"
+dest_files=["res://.godot/imported/ChickenCoop.obj-b3b92c276910a748669f8b0b97e1bc21.mesh", "res://.godot/imported/ChickenCoop.obj-b3b92c276910a748669f8b0b97e1bc21.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
