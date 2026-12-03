@@ -29,6 +29,10 @@ sky_material = SubResource("ProceduralSkyMaterial_hrmi8")
 background_mode = 2
 sky = SubResource("Sky_4xfga")
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1vivr"]
+radius = 1.1962891
+height = 4.1013184
+
 [node name="Node3D" type="Node3D" unique_id=448322730]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=482940842]
@@ -176,7 +180,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.360638, 0.50005245, 8.2341
 [node name="Tree_04" parent="Trees" unique_id=1847116322 instance=ExtResource("12_wslke")]
 
 [node name="Tree_05" parent="Trees" unique_id=1662626417 instance=ExtResource("12_wslke")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.902344, -0.066449404, -11.400738)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32.984043, -0.066449404, -14.463121)
 
 [node name="Tree_06" parent="Trees" unique_id=398619266 instance=ExtResource("12_wslke")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.072753906, -1.6212463e-05, -27.25666)
@@ -1295,4 +1299,49 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.699187, 0.35787517, -23.24
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.854866, 0.3578754, -26.904488)
 
 [node name="cow" parent="." unique_id=1786927423 instance=ExtResource("11_mlgqr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.983276, 0.5341455, -6.694153)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.840784, 0.5341455, -9.341359)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="cow" unique_id=588713919]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 1.2176303, 0.10266113)
+shape = SubResource("CapsuleShape3D_1vivr")
+
+[node name="rest" type="Timer" parent="cow" unique_id=1748038654]
+wait_time = 2.0
+one_shot = true
+
+[node name="Skeleton3D" parent="cow/Cow/Armature" parent_id_path=PackedInt32Array(1786927423, 1825198304, 288844682) index="0" unique_id=1380532168]
+bones/1/rotation = Quaternion(0.7071068, -6.209646e-07, -6.209645e-07, 0.7071067)
+bones/3/position = Vector3(2.688825e-05, 0.011510411, -8.67708e-05)
+bones/4/rotation = Quaternion(0.0015316998, -0.0015319793, 0.70710516, 0.70710516)
+bones/5/rotation = Quaternion(0.703962, -0.69745475, -0.08083715, 0.10705068)
+bones/6/rotation = Quaternion(0.18324056, -0.018661192, 0.0034790868, 0.98288476)
+bones/8/position = Vector3(-0.0016234034, 0.0017636693, -0.010892635)
+bones/8/rotation = Quaternion(0.0010044532, -0.0010051713, 0.707106, 0.7071061)
+bones/9/rotation = Quaternion(0.6754388, -0.68119305, 0.18401879, -0.21423234)
+bones/10/rotation = Quaternion(-0.35146433, 0.018116632, 0.0068026204, 0.9360013)
+bones/12/rotation = Quaternion(0.707105, 0.70710486, 0.0016303749, -0.0016306548)
+bones/13/rotation = Quaternion(-0.057434652, -0.13032891, 0.70625645, 0.69348216)
+bones/14/rotation = Quaternion(0.18302466, 0.051401887, -0.0095829815, 0.9817169)
+bones/16/position = Vector3(0.0013152409, 0.0017636693, -0.010892635)
+bones/16/rotation = Quaternion(0.7071062, 0.7071063, 0.0008663558, -0.0008670737)
+bones/17/rotation = Quaternion(0.1907959, 0.2076444, 0.67355627, 0.6832297)
+bones/18/rotation = Quaternion(-0.35151497, -0.0088962475, -0.003340601, 0.93613404)
+bones/20/position = Vector3(-0.00016141355, 0.004255637, -0.013313316)
+bones/20/rotation = Quaternion(0.60080343, -0.03016121, 0.03526711, 0.7980488)
+bones/21/rotation = Quaternion(0.98885596, 3.1474094e-08, 2.23642e-07, -0.14887528)
+bones/22/rotation = Quaternion(-0.6231534, 9.0575064e-08, -7.589477e-08, 0.78209966)
+bones/23/rotation = Quaternion(-1.8223004e-08, 0.98608583, -0.16623694, 2.7314604e-07)
+bones/24/rotation = Quaternion(-0.048028953, 2.6759114e-08, 4.5447155e-08, 0.998846)
+bones/26/rotation = Quaternion(0.0054439656, 0.86556005, 0.50029516, -0.021930087)
+bones/27/rotation = Quaternion(0.15129425, -0.018451845, -0.013046658, 0.9882304)
+bones/28/rotation = Quaternion(-0.6245376, -0.19781438, 0.16660775, 0.7369289)
+bones/30/rotation = Quaternion(3.5765906e-06, 0.67050743, 0.7419029, 3.2289404e-06)
+bones/31/rotation = Quaternion(0.086390205, 0.0012038474, -0.013495129, 0.99616927)
+bones/33/rotation = Quaternion(0.7071068, -6.209646e-07, -6.209645e-07, 0.7071067)
+bones/35/rotation = Quaternion(0.7071068, -9.581396e-07, -9.581394e-07, 0.7071067)
+bones/37/rotation = Quaternion(0.7071068, -9.581396e-07, -9.581394e-07, 0.7071067)
+
+[connection signal="timeout" from="cow/rest" to="cow" method="_on_rest_timeout"]
+
+[editable path="cow"]
+[editable path="cow/Cow"]

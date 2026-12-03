@@ -4156,7 +4156,6 @@ _subresources={
 },
 "nodes": {
 "PATH:Armature/Skeleton3D/Cow": {
-"generate/physics": true,
 "physics/body_type": 1
 }
 }
