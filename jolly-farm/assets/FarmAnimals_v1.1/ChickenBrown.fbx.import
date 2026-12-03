@@ -42,7 +42,8 @@ materials/extract_path=""
 _subresources={
 "nodes": {
 "PATH:ChickenBrown": {
-"generate/physics": true
+"generate/physics": true,
+"physics/body_type": 1
 }
 }
 }
