@@ -1,10 +1,13 @@
 extends CharacterBody3D
 
-const SPEED = 5.0
+const SPEED = 2
 const JUMP_VELOCITY = 4.5
 var collision=true
 var a=0
 var b=0
+
+func _ready() -> void:
+	position.y=0 
 
 func _physics_process(delta: float) -> void:
 	visible=true
@@ -17,7 +20,7 @@ func _physics_process(delta: float) -> void:
 		b=randf_range(-1,1)
 		collision=false
 	velocity.x = a * SPEED
-	velocity.y = b * SPEED
-	rotation=Vector3(velocity.x,velocity.y,0)
-		
+	velocity.z = b * SPEED
+	velocity.y=0
+	look_at(global_position-velocity)
 	collision=move_and_collide(velocity*delta)
