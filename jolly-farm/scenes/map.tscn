@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://c87jb10tqa6mt"]
 
-[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://scenes/proto_controller.tscn" id="1_4xfga"]
 [ext_resource type="Script" uid="uid://bpab8v8q82owo" path="res://scripts/game_control.gd" id="1_mo32q"]
+[ext_resource type="PackedScene" uid="uid://d0it0gw64vgtu" path="res://scenes/proto_controller.tscn" id="2_6k6j1"]
 [ext_resource type="PackedScene" uid="uid://bhfjymyqf6eqx" path="res://assets/FarmAnimals_v1.1/ChickenBrown.fbx" id="2_nakos"]
 [ext_resource type="PackedScene" uid="uid://bxg13r7dwbdgc" path="res://assets/FarmAnimals_v1.1/CowBlW.fbx" id="3_jh32y"]
+[ext_resource type="Script" uid="uid://c1bvqtjd8jt56" path="res://scripts/sun.gd" id="3_m335s"]
 [ext_resource type="PackedScene" uid="uid://da6yvo51u2nfs" path="res://assets/FarmAnimals_v1.1/DuckWhite.fbx" id="4_be0no"]
 [ext_resource type="PackedScene" uid="uid://471bbv57iwug" path="res://assets/FarmAnimals_v1.1/Pig.fbx" id="5_blm8a"]
 [ext_resource type="PackedScene" uid="uid://t5wydns3ml63" path="res://assets/FarmAnimals_v1.1/SheepWhite.fbx" id="6_mlgqr"]
@@ -40,6 +41,11 @@ buffer = PackedFloat32Array(0.2989194, -0.035329763, 0, 124.78508, 0.035321135, 
 [node name="Node3D" type="Node3D" unique_id=448322730]
 script = ExtResource("1_mo32q")
 
+[node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("2_6k6j1")]
+transform = Transform3D(1, 0, 0, 0, 0.9848078, 0.1736482, 0, -0.1736482, 0.9848078, 0, 0, 0)
+can_sprint = true
+can_freefly = true
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=482940842]
 environment = SubResource("Environment_paxxb")
 
@@ -47,11 +53,7 @@ environment = SubResource("Environment_paxxb")
 transform = Transform3D(1, 0, 0, 0, 0.9848077, 0.17364818, 0, -0.17364818, 0.9848077, 0, 0, 0)
 light_color = Color(0.99999934, 0.9897154, 0.66882235, 1)
 shadow_enabled = true
-
-[node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("1_4xfga")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8726707, 1.0996466, -11.8887005)
-can_sprint = true
-can_freefly = true
+script = ExtResource("3_m335s")
 
 [node name="ChickenBrown" parent="." unique_id=167889871 instance=ExtResource("2_nakos")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.9411087, 0.883957, 1.5578628)

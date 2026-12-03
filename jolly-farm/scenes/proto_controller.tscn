@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://bs72ogkvdd7d6"]
+[gd_scene format=4 uid="uid://d0it0gw64vgtu"]
 
 [ext_resource type="Script" uid="uid://bi5wd5mysmt5q" path="res://scripts/proto_controller.gd" id="1_caisl"]
 [ext_resource type="Texture2D" uid="uid://dvf18cq7ei1r1" path="res://assets/Farm_Girl_1.png" id="2_tnf2d"]
