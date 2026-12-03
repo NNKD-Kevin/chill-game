@@ -21,12 +21,19 @@
 [ext_resource type="PackedScene" uid="uid://djte75u8ncnwo" path="res://assets/Grass_02.fbx" id="17_c70he"]
 [ext_resource type="PackedScene" uid="uid://dofu3ob5kb4or" path="res://scenes/pig.tscn" id="19_6k6j1"]
 
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_m335s"]
+sky_top_color = Color(0.20409507, 0.25102875, 0.31355527, 1)
+sky_curve = 0.2121321
+
 [sub_resource type="Sky" id="Sky_m335s"]
+sky_material = SubResource("ProceduralSkyMaterial_m335s")
 
 [sub_resource type="Environment" id="Environment_m335s"]
 background_mode = 2
+background_energy_multiplier = 1.53
 sky = SubResource("Sky_m335s")
-ambient_light_sky_contribution = 0.06
+ambient_light_color = Color(0.014985678, 0.013545238, 0.012949772, 1)
+ambient_light_sky_contribution = 0.53
 fog_sky_affect = 0.178
 
 [sub_resource type="MultiMesh" id="MultiMesh_mo32q"]
