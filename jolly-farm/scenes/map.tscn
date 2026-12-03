@@ -11,9 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://4pg5vn2gd7a0" path="res://assets/Farm Buildings by Quaternius/FBX/BigBarn.fbx" id="8_be0no"]
 [ext_resource type="PackedScene" uid="uid://b4warm1n6f0i6" path="res://assets/Farm Buildings by Quaternius/FBX/Fence.fbx" id="9_blm8a"]
 [ext_resource type="PackedScene" uid="uid://bp3oaqgcfu0eu" path="res://assets/Farm Buildings by Quaternius/FBX/TowerWindmill.fbx" id="10_blm8a"]
-[ext_resource type="PackedScene" uid="uid://oy1qrvi0rnlj" path="res://assets/Mud_01.fbx" id="11_mlgqr"]
-[ext_resource type="PackedScene" uid="uid://d13wh888x7xxl" path="res://assets/Tree_04.fbx" id="12_wslke"]
 [ext_resource type="PackedScene" uid="uid://b52lu7r3y3y33" path="res://scenes/cow.tscn" id="11_mlgqr"]
+[ext_resource type="PackedScene" uid="uid://d13wh888x7xxl" path="res://assets/Tree_04.fbx" id="12_wslke"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -146,10 +145,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.360638, 0.50005245, 8.2341
 [node name="Tree_04" parent="Trees" unique_id=1847116322 instance=ExtResource("12_wslke")]
 
 [node name="Tree_05" parent="Trees" unique_id=1662626417 instance=ExtResource("12_wslke")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.269836, -0.21786737, -7.091277)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.708489, 0.5335658, -11.400738)
 
 [node name="cow" parent="." unique_id=722740606 instance=ExtResource("11_mlgqr")]
 transform = Transform3D(0.6339616, 0, -0.77336454, 0, 1, 0, 0.77336454, 0, 0.6339616, 17.488398, 1.9651566, -9.78772)
 
 [editable path="cow"]
+[editable path="cow/Cow"]
