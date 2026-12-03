@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c87jb10tqa6mt"]
 
-[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/brackeys-proto-controller/proto_controller/proto_controller.tscn" id="1_4xfga"]
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://scenes/proto_controller.tscn" id="1_4xfga"]
 [ext_resource type="Script" uid="uid://bpab8v8q82owo" path="res://scripts/game_control.gd" id="1_mo32q"]
 [ext_resource type="PackedScene" uid="uid://bhfjymyqf6eqx" path="res://assets/FarmAnimals_v1.1/ChickenBrown.fbx" id="2_nakos"]
 [ext_resource type="PackedScene" uid="uid://bxg13r7dwbdgc" path="res://assets/FarmAnimals_v1.1/CowBlW.fbx" id="3_jh32y"]
@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://qsp1qvasfpbb" path="res://assets/Farm Buildings by Quaternius/FBX/Well.fbx" id="15_c00ee"]
 [ext_resource type="PackedScene" uid="uid://clt527jyln72y" path="res://assets/Box_01.fbx" id="16_p7tei"]
 [ext_resource type="PackedScene" uid="uid://djte75u8ncnwo" path="res://assets/Grass_02.fbx" id="17_c70he"]
+[ext_resource type="PackedScene" uid="uid://dofu3ob5kb4or" path="res://scenes/pig.tscn" id="19_6k6j1"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -204,3 +205,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8788915, 0.48928797, -8.40
 
 [node name="cow2" parent="." unique_id=484937558 instance=ExtResource("11_mlgqr")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.677431, 0.5340229, -7.066354)
+
+[node name="pig" parent="." unique_id=76470086 instance=ExtResource("19_6k6j1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.409802, 0.50039655, 14.263389)
+
+[node name="pig2" parent="." unique_id=358554128 instance=ExtResource("19_6k6j1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.279242, 0.50039655, 11.026581)
+
+[editable path="ChickenBrown"]
