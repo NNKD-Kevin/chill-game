@@ -2,12 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bpab8v8q82owo" path="res://scripts/game_control.gd" id="1_mo32q"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://scenes/proto_controller.tscn" id="2_6k6j1"]
-[ext_resource type="PackedScene" uid="uid://bhfjymyqf6eqx" path="res://assets/FarmAnimals_v1.1/ChickenBrown.fbx" id="2_nakos"]
-[ext_resource type="PackedScene" uid="uid://bxg13r7dwbdgc" path="res://assets/FarmAnimals_v1.1/CowBlW.fbx" id="3_jh32y"]
 [ext_resource type="Script" uid="uid://c1bvqtjd8jt56" path="res://scripts/sun.gd" id="3_m335s"]
-[ext_resource type="PackedScene" uid="uid://da6yvo51u2nfs" path="res://assets/FarmAnimals_v1.1/DuckWhite.fbx" id="4_be0no"]
-[ext_resource type="PackedScene" uid="uid://471bbv57iwug" path="res://assets/FarmAnimals_v1.1/Pig.fbx" id="5_blm8a"]
-[ext_resource type="PackedScene" uid="uid://t5wydns3ml63" path="res://assets/FarmAnimals_v1.1/SheepWhite.fbx" id="6_mlgqr"]
 [ext_resource type="PackedScene" uid="uid://mtqwofso15tj" path="res://assets/Farm Buildings by Quaternius/FBX/ChickenCoop.fbx" id="7_gw3fx"]
 [ext_resource type="PackedScene" uid="uid://cgad7ck6w1ar4" path="res://assets/Terrain_01.fbx" id="7_wslke"]
 [ext_resource type="PackedScene" uid="uid://4pg5vn2gd7a0" path="res://assets/Farm Buildings by Quaternius/FBX/BigBarn.fbx" id="8_be0no"]
@@ -17,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://b52lu7r3y3y33" path="res://scenes/cow.tscn" id="11_mlgqr"]
 [ext_resource type="PackedScene" uid="uid://oy1qrvi0rnlj" path="res://assets/Mud_01.fbx" id="12_n1psn"]
 [ext_resource type="PackedScene" uid="uid://qsp1qvasfpbb" path="res://assets/Farm Buildings by Quaternius/FBX/Well.fbx" id="15_c00ee"]
+[ext_resource type="PackedScene" uid="uid://dd7mnasfsr6fn" path="res://scenes/chicken.tscn" id="16_c70he"]
 [ext_resource type="PackedScene" uid="uid://clt527jyln72y" path="res://assets/Box_01.fbx" id="16_p7tei"]
 [ext_resource type="PackedScene" uid="uid://djte75u8ncnwo" path="res://assets/Grass_02.fbx" id="17_c70he"]
 [ext_resource type="PackedScene" uid="uid://dofu3ob5kb4or" path="res://scenes/pig.tscn" id="19_6k6j1"]
@@ -54,21 +50,6 @@ transform = Transform3D(1, 0, 0, 0, 0.9848077, 0.17364818, 0, -0.17364818, 0.984
 light_color = Color(0.99999934, 0.9897154, 0.66882235, 1)
 shadow_enabled = true
 script = ExtResource("3_m335s")
-
-[node name="ChickenBrown" parent="." unique_id=167889871 instance=ExtResource("2_nakos")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.9411087, 0.883957, 1.5578628)
-
-[node name="CowBlW" parent="." unique_id=865247300 instance=ExtResource("3_jh32y")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0146737, 0.50599563, -8.762493)
-
-[node name="DuckWhite" parent="." unique_id=947527379 instance=ExtResource("4_be0no")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7055383, 0.50362295, -4.285494)
-
-[node name="Pig" parent="." unique_id=228587028 instance=ExtResource("5_blm8a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4961128, 0.50716585, -4.645253)
-
-[node name="SheepWhite" parent="." unique_id=2026434680 instance=ExtResource("6_mlgqr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.427443, 0.54780656, -9.498259)
 
 [node name="Fences" type="CSGCombiner3D" parent="." unique_id=1004540704]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.132993, 0.51082236, -0.51095915)
@@ -214,4 +195,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.409802, 0.50039655, 14.26
 [node name="pig2" parent="." unique_id=358554128 instance=ExtResource("19_6k6j1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.279242, 0.50039655, 11.026581)
 
-[editable path="ChickenBrown"]
+[node name="chicken" parent="." unique_id=254262235 instance=ExtResource("16_c70he")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.49587, 0.5000001, 3.6882668)
+
+[node name="chicken2" parent="." unique_id=119503893 instance=ExtResource("16_c70he")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.747004, 0.5000001, 1.9427488)

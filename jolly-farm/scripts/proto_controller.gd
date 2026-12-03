@@ -6,6 +6,8 @@ extends CharacterBody3D
 @onready var viewpoints=[_1_st_person,_2_nd_person,_3_rd_person]
 var viewpoint_index=2
 @onready var watering_can: Node3D = $WateringCan_01
+@onready var sickle: MeshInstance3D = $Sickle
+@onready var hanging_lantern: Node3D = $hanging_lantern
 
 
 @export var can_move : bool = true
@@ -57,7 +59,7 @@ var freeflying : bool = false
 ## IMPORTANT REFERENCES
 @onready var head: Node3D = $Head
 @onready var collider: CollisionShape3D = $Collider
-
+var holding_item=null
 func _ready() -> void:
 	check_input_mappings()
 	look_rotation.y = rotation.y
@@ -68,9 +70,13 @@ func _input(event: InputEvent) -> void:
 		viewpoint_index+=1
 		viewpoints[viewpoint_index%3].make_current()
 	if Input.is_action_just_pressed("1stItem"):
-		watering_can.visible=not watering_can.visible
+		switch_item_to(watering_can)
+	if Input.is_action_just_pressed("2ndItem"):
+		switch_item_to(sickle)
+	if Input.is_action_just_pressed('3rdItem'):
+		switch_item_to(hanging_lantern)
 	"res://assets/rabbits&hen/"
-	
+
 func _unhandled_input(event: InputEvent) -> void:
 	# Mouse capturing
 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
@@ -169,7 +175,15 @@ func release_mouse():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	mouse_captured = false
 
-
+func switch_item_to(item):
+	watering_can.visible=false
+	sickle.visible=false
+	hanging_lantern.visible=false
+	if holding_item!=item:
+		holding_item=item
+		holding_item.visible=true
+	else:
+		holding_item=null
 ## Checks if some Input Actions haven't been created.
 ## Disables functionality accordingly.
 func check_input_mappings():
