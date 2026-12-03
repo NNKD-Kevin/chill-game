@@ -12,7 +12,7 @@ script = ExtResource("1_4a8uq")
 [node name="Pig" parent="." unique_id=1931577626 instance=ExtResource("1_sq5kf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018633604, 0, 0.013408184)
 
-[node name="Skeleton3D" parent="Pig/Armature" parent_id_path=PackedInt32Array(1931577626, 901291238) index="0" unique_id=2117354766]
+[node name="Skeleton3D" parent="Pig/Armature" parent_id_path=PackedInt32Array(1931577626, 498014236) index="0" unique_id=917057238]
 bones/1/rotation = Quaternion(0.7071068, -7.052583e-07, -7.052583e-07, 0.7071067)
 bones/1/scale = Vector3(1, 1, 1)
 bones/3/position = Vector3(1.3444125e-05, 0.0057552056, -4.33854e-05)
@@ -65,7 +65,7 @@ bones/31/scale = Vector3(1, 1, 1)
 bones/33/rotation = Quaternion(0.7071068, -1.1267269e-06, -1.1267267e-06, 0.7071067)
 bones/33/scale = Vector3(1, 1, 1)
 
-[node name="AnimationPlayer" parent="Pig" index="1" unique_id=241766357]
+[node name="AnimationPlayer" parent="Pig" index="1" unique_id=1878229108]
 autoplay = &"Armature|Jump"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=27041212]
