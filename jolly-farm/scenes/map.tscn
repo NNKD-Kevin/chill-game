@@ -144,9 +144,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.2979432, -5.426203, 0.49999976
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.426203, -0.49999976, -6.470887)
 multimesh = SubResource("MultiMesh_mo32q")
 
-[node name="Terrain_01" parent="Terrain" index="1" unique_id=206177342]
-transform = Transform3D(0.69422555, 0, 0, 0, 1, 0, 0, 0, 0.7037541, 0, 0, 0)
-
 [node name="BigBarn" parent="." unique_id=1665884484 instance=ExtResource("8_be0no")]
 transform = Transform3D(-0.99497455, 0, -0.10012811, 0, 1, 0, 0.10012811, 0, -0.99497455, 17.050053, 0.50400496, 3.155322)
 metadata/_edit_lock_ = true
@@ -203,7 +200,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.452063, 0.5000005, -6.3280
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.123875, 0.5000005, -6.3280745)
 
 [node name="cow" parent="." unique_id=1786927423 instance=ExtResource("11_mlgqr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.363159, 0.5340234, -7.3047485)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8788915, 0.48928797, -8.404444)
 
-[editable path="cow"]
-[editable path="cow/Cow"]
+[node name="cow2" parent="." unique_id=484937558 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.677431, 0.5340229, -7.066354)

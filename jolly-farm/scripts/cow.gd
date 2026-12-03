@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-const SPEED = 2
+const SPEED = 3
 const TURN_SPEED=2
 const JUMP_VELOCITY = 4.5
 var dir:=Vector2.RIGHT
