@@ -4,9 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://df1j66khb4uxc" path="res://assets/Farm Animals Animated  by Quaternius/FBX/Cow.fbx" id="1_fgglk"]
 
 [node name="cow" type="CharacterBody3D" unique_id=1786927423]
-transform = Transform3D(-0.67912894, 0, -0.73401904, 0, 1, 0, 0.73401904, 0, -0.67912894, 0, 0, 0)
 disable_mode = 2
-axis_lock_linear_y = true
 script = ExtResource("1_cairq")
 
 [node name="Cow" parent="." unique_id=1825198304 instance=ExtResource("1_fgglk")]

@@ -193,23 +193,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.955162, -1.6212463e-05, 23
 [node name="Tree_10" parent="Trees" unique_id=1507866485 instance=ExtResource("12_wslke")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58.09518, -1.2397766e-05, -15.064808)
 
-[node name="cow" parent="." unique_id=722740606 instance=ExtResource("11_mlgqr")]
-transform = Transform3D(0.6339616, 0, -0.77336454, 0, 1, 0, 0.77336454, 0, 0.6339616, 17.488398, 1.9651566, -21.617073)
-
-[node name="Skeleton3D" parent="cow/Cow/Armature" parent_id_path=PackedInt32Array(722740606, 1825198304, 1032395970) index="0" unique_id=164574707]
-bones/1/position = Vector3(-0.00911771, 0.0010000349, 0.01927023)
-bones/3/position = Vector3(5.37765e-05, 0.023020824, -0.0001735416)
-bones/4/position = Vector3(-0.0032468068, 0.0026988387, 0.01873094)
-bones/8/position = Vector3(-0.0032468068, 0.003527339, -0.021785272)
-bones/12/position = Vector3(0.0026304817, 0.0026988387, 0.01873094)
-bones/16/position = Vector3(0.0026304817, 0.003527339, -0.021785272)
-bones/20/position = Vector3(-0.0003228271, 0.008511275, -0.026626632)
-bones/26/position = Vector3(-0.0007365466, 0.006714885, 0.016744575)
-bones/30/position = Vector3(-0.0003228271, 0.011335414, -0.01734586)
-bones/33/position = Vector3(-0.008358625, 0.0010000349, -0.026047202)
-bones/35/position = Vector3(0.00860894, 0.0010000349, 0.01927023)
-bones/37/position = Vector3(0.007849856, 0.0010000349, -0.026047202)
-
 [node name="Well" parent="." unique_id=747202283 instance=ExtResource("15_c00ee")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.28066, 0.50718415, 20.227512)
 
@@ -1311,5 +1294,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.699187, 0.35787517, -23.24
 [node name="Grass_08" parent="Grass5/Pad9" unique_id=580556678 instance=ExtResource("17_c70he")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.854866, 0.3578754, -26.904488)
 
-[editable path="cow"]
-[editable path="cow/Cow"]
+[node name="cow" parent="." unique_id=1786927423 instance=ExtResource("11_mlgqr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.983276, 0.5341455, -6.694153)
