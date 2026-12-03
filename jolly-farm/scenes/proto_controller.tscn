@@ -1,7 +1,8 @@
-[gd_scene format=4 uid="uid://d0it0gw64vgtu"]
+[gd_scene format=4 uid="uid://bs72ogkvdd7d6"]
 
 [ext_resource type="Script" uid="uid://bi5wd5mysmt5q" path="res://scripts/proto_controller.gd" id="1_caisl"]
-[ext_resource type="Texture2D" uid="uid://dvf18cq7ei1r1" path="res://assets/Farm_Girl_1.png" id="2_tnf2d"]
+[ext_resource type="Texture2D" path="res://assets/Farm_Girl_1.png" id="2_tnf2d"]
+[ext_resource type="PackedScene" uid="uid://c05y8rfd0p7g4" path="res://assets/Misc/WateringCan_01.fbx" id="3_h1xqo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iof21"]
 albedo_color = Color(0.91806, 0.575202, 0.222449, 1)
@@ -307,3 +308,7 @@ transform = Transform3D(0.08082181, -0.9945079, -0.066496536, 0.9966347, 0.08154
 mesh = SubResource("ArrayMesh_7nwva")
 skin = SubResource("Skin_qvb24")
 skeleton = NodePath("..")
+
+[node name="WateringCan_01" parent="." unique_id=909905681 instance=ExtResource("3_h1xqo")]
+transform = Transform3D(-0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, -0.7071068, -0.45607287, 0.8313265, -0.042190492)
+visible = false

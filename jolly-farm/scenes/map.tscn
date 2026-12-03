@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c87jb10tqa6mt"]
 
 [ext_resource type="Script" uid="uid://bpab8v8q82owo" path="res://scripts/game_control.gd" id="1_mo32q"]
-[ext_resource type="PackedScene" uid="uid://d0it0gw64vgtu" path="res://scenes/proto_controller.tscn" id="2_6k6j1"]
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://scenes/proto_controller.tscn" id="2_6k6j1"]
 [ext_resource type="PackedScene" uid="uid://bhfjymyqf6eqx" path="res://assets/FarmAnimals_v1.1/ChickenBrown.fbx" id="2_nakos"]
 [ext_resource type="PackedScene" uid="uid://bxg13r7dwbdgc" path="res://assets/FarmAnimals_v1.1/CowBlW.fbx" id="3_jh32y"]
 [ext_resource type="Script" uid="uid://c1bvqtjd8jt56" path="res://scripts/sun.gd" id="3_m335s"]

@@ -1,0 +1,260 @@
+[gd_scene load_steps=23 format=3]
+
+[ext_resource type="PackedScene" path="res://addons/low_poly_animals/models/chicken_model.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.1918, 0.3108, 0.1760)
+
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(0.1460, 0.0540, 0.1340)
+
+[sub_resource type="BoxShape3D" id="box2"]
+size = Vector3(0.1200, 0.0570, 0.1320)
+
+[sub_resource type="BoxShape3D" id="box3"]
+size = Vector3(0.0170, 0.0057, 0.0205)
+
+[sub_resource type="BoxShape3D" id="box4"]
+size = Vector3(0.0800, 0.1080, 0.1470)
+
+[sub_resource type="BoxShape3D" id="box5"]
+size = Vector3(0.0569, 0.0816, 0.0580)
+
+[sub_resource type="BoxShape3D" id="box6"]
+size = Vector3(0.0569, 0.0946, 0.0892)
+
+[sub_resource type="BoxShape3D" id="box7"]
+size = Vector3(0.0166, 0.0416, 0.0838)
+
+[sub_resource type="BoxShape3D" id="box8"]
+size = Vector3(0.0670, 0.1054, 0.0124)
+
+[sub_resource type="BoxShape3D" id="box9"]
+size = Vector3(0.0569, 0.0816, 0.0580)
+
+[sub_resource type="BoxShape3D" id="box10"]
+size = Vector3(0.0569, 0.0946, 0.0892)
+
+[sub_resource type="BoxShape3D" id="box11"]
+size = Vector3(0.0166, 0.0416, 0.0838)
+
+[sub_resource type="BoxShape3D" id="box12"]
+size = Vector3(0.0670, 0.1054, 0.0124)
+
+[sub_resource type="BoxShape3D" id="box13"]
+size = Vector3(0.0164, 0.0310, 0.0090)
+
+[sub_resource type="BoxShape3D" id="box14"]
+size = Vector3(0.0113, 0.0134, 0.0068)
+
+[sub_resource type="BoxShape3D" id="box15"]
+size = Vector3(0.0113, 0.0134, 0.0068)
+
+[sub_resource type="BoxShape3D" id="box16"]
+size = Vector3(0.0512, 0.2120, 0.0960)
+
+[sub_resource type="BoxShape3D" id="box17"]
+size = Vector3(0.0455, 0.1560, 0.0760)
+
+[sub_resource type="BoxShape3D" id="box18"]
+size = Vector3(0.0512, 0.2120, 0.0960)
+
+[sub_resource type="BoxShape3D" id="box19"]
+size = Vector3(0.0455, 0.1560, 0.0760)
+
+[sub_resource type="BoxShape3D" id="box20"]
+size = Vector3(0.0964, 0.1499, 0.1725)
+
+[node name="chicken" instance=ExtResource("1")]
+
+[node name="hips" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "hips"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/hips"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/hips/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.96932, 0.24589, 0.00000, -0.24589, -0.96932, 0.00000, -0.01600, -0.00450)
+shape = SubResource("box0")
+
+[node name="neck" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "neck"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/neck"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/neck/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.38711, 0.92208, 0.00000, -0.92208, -0.38711, 0.00000, 0.01140, 0.00390)
+shape = SubResource("box1")
+
+[node name="neck2" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "neck2"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/neck2"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/neck2/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.24252, 0.97012, 0.00000, -0.97012, -0.24252, 0.00000, 0.00930, 0.00160)
+shape = SubResource("box2")
+
+[node name="neck3" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "neck3"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/neck3"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/neck3/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.12770, 0.99179, 0.00000, -0.99179, -0.12770, 0.00850, 0.04390, -0.02260)
+shape = SubResource("box3")
+
+[node name="head" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "head"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/head"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/head/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.90398, 0.42736, 0.00000, -0.42736, -0.90398, 0.00000, 0.02420, -0.00350)
+shape = SubResource("box4")
+
+[node name="leg_bl" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "leg_bl"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/leg_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/leg_bl/Collision"]
+transform = Transform3D(0.99467, -0.03014, 0.09856, 0.03014, -0.82938, -0.55791, 0.09856, 0.55791, -0.82405, 0.00130, 0.04500, -0.00740)
+shape = SubResource("box5")
+
+[node name="shin_bl" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "shin_bl"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/shin_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/shin_bl/Collision"]
+transform = Transform3D(0.99994, 0.00962, -0.00490, -0.00962, 0.58753, -0.80912, -0.00490, 0.80912, 0.58759, 0.00040, 0.04740, -0.00970)
+shape = SubResource("box6")
+
+[node name="foot_bl" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "foot_bl"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/foot_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/foot_bl/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.35828, -0.93371, 0.00000, 0.93371, -0.35828, -0.00000, 0.03680, 0.00040)
+shape = SubResource("box7")
+
+[node name="toe_bl" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "toe_bl"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/toe_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/toe_bl/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.99041, -0.13687, 0.00000, 0.13687, -0.99041, -0.00000, 0.01810, 0.00180)
+shape = SubResource("box8")
+
+[node name="leg_br" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "leg_br"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/leg_br"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/leg_br/Collision"]
+transform = Transform3D(0.99467, 0.03014, -0.09856, -0.03014, -0.82938, -0.55791, -0.09856, 0.55791, -0.82405, -0.00130, 0.04500, -0.00740)
+shape = SubResource("box9")
+
+[node name="shin_br" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "shin_br"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/shin_br"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/shin_br/Collision"]
+transform = Transform3D(0.99994, -0.00962, 0.00490, 0.00962, 0.58753, -0.80912, 0.00490, 0.80912, 0.58759, -0.00040, 0.04740, -0.00970)
+shape = SubResource("box10")
+
+[node name="foot_br" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "foot_br"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/foot_br"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/foot_br/Collision"]
+transform = Transform3D(1.00000, 0.00000, -0.00000, -0.00000, -0.35828, -0.93371, 0.00000, 0.93371, -0.35828, 0.00000, 0.03680, 0.00040)
+shape = SubResource("box11")
+
+[node name="toe_br" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "toe_br"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/toe_br"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/toe_br/Collision"]
+transform = Transform3D(1.00000, 0.00000, -0.00000, -0.00000, -0.99041, -0.13687, 0.00000, 0.13687, -0.99041, 0.00000, 0.01810, 0.00180)
+shape = SubResource("box12")
+
+[node name="jaw" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "jaw"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/jaw"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/jaw/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.97846, -0.20688, 0.00000, 0.20688, -0.97846, 0.00000, 0.01510, -0.00120)
+shape = SubResource("box13")
+
+[node name="lid_l" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "lid_l"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/lid_l"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/lid_l/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, 0.00002, 0.99998, 0.00000, -0.99998, 0.00002, -0.00110, 0.00310, -0.00010)
+shape = SubResource("box14")
+
+[node name="lid_r" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "lid_r"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/lid_r"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/lid_r/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, 0.00002, 0.99998, 0.00000, -0.99998, 0.00002, 0.00110, 0.00310, -0.00010)
+shape = SubResource("box15")
+
+[node name="wing_l" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "wing_l"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/wing_l"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/wing_l/Collision"]
+transform = Transform3D(0.98434, -0.17351, 0.03122, 0.17351, 0.92210, -0.34585, 0.03122, 0.34585, 0.93777, -0.00790, 0.08670, -0.00080)
+shape = SubResource("box16")
+
+[node name="tip_l" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "tip_l"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/tip_l"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/tip_l/Collision"]
+transform = Transform3D(0.96274, 0.26992, 0.01671, -0.26992, 0.95524, 0.12102, 0.01671, -0.12102, 0.99251, -0.00140, 0.05260, -0.02550)
+shape = SubResource("box17")
+
+[node name="wing_r" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "wing_r"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/wing_r"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/wing_r/Collision"]
+transform = Transform3D(0.98434, 0.17351, -0.03122, -0.17351, 0.92210, -0.34585, -0.03122, 0.34585, 0.93777, 0.00790, 0.08670, -0.00080)
+shape = SubResource("box18")
+
+[node name="tip_r" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "tip_r"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/tip_r"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/tip_r/Collision"]
+transform = Transform3D(0.96274, -0.26992, -0.01671, 0.26992, 0.95524, 0.12102, -0.01671, -0.12102, 0.99251, 0.00140, 0.05260, -0.02550)
+shape = SubResource("box19")
+
+[node name="tail" type="BoneAttachment3D" parent="chicken/Skeleton3D"]
+bone_name = "tail"
+
+[node name="Collision" type="StaticBody3D" parent="chicken/Skeleton3D/tail"]
+
+[node name="Box" type="CollisionShape3D" parent="chicken/Skeleton3D/tail/Collision"]
+transform = Transform3D(0.99539, -0.08100, -0.05131, 0.08100, 0.42401, 0.90202, -0.05131, -0.90202, 0.42862, -0.00640, 0.06440, -0.02310)
+shape = SubResource("box20")
+
+[node name="AnimationPlayer" parent="."]
+autoplay = "idle"

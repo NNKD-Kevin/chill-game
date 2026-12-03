@@ -1,22 +1,18 @@
-# ProtoController v1.0 by Brackeys
-# CC0 License
-# Intended for rapid prototyping of first-person games.
-# Happy prototyping!
 
 extends CharacterBody3D
 @onready var _1_st_person: Camera3D = $"Head/1st Person"
 @onready var _2_nd_person: Camera3D = $"Head/2nd Person"
 @onready var _3_rd_person: Camera3D = $"Head/3rd Person"
+@onready var viewpoints=[_1_st_person,_2_nd_person,_3_rd_person]
+var viewpoint_index=2
+@onready var watering_can: Node3D = $WateringCan_01
 
-## Can we move around?
+
 @export var can_move : bool = true
-## Are we affected by gravity?
+
 @export var has_gravity : bool = true
-## Can we press to jump?
 @export var can_jump : bool = true
-## Can we hold to run?
 @export var can_sprint : bool = false
-## Can we press to enter freefly mode (noclip)?
 @export var can_freefly : bool = false
 
 @export_group("Speeds")
@@ -66,13 +62,15 @@ func _ready() -> void:
 	check_input_mappings()
 	look_rotation.y = rotation.y
 	look_rotation.x = head.rotation.x
+	_3_rd_person.make_current()
 func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("1stperson"):
-		_1_st_person.make_current()
-	if Input.is_action_just_pressed("2ndperson"):
-		_2_nd_person.make_current()
-	if Input.is_action_just_pressed("3rdperson"):
-		_3_rd_person.make_current()
+	if Input.is_action_just_pressed("viewpoint"):
+		viewpoint_index+=1
+		viewpoints[viewpoint_index%3].make_current()
+	if Input.is_action_just_pressed("1stItem"):
+		watering_can.visible=not watering_can.visible
+	"res://assets/rabbits&hen/"
+	
 func _unhandled_input(event: InputEvent) -> void:
 	# Mouse capturing
 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):

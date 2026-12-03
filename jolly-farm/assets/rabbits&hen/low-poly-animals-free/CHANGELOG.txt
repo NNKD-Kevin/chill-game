@@ -1,0 +1,24 @@
+Low-Poly Animals Free: changes, newest first
+
+2.0.0 (25 Nov 2026)
+- The rabbit and the hen are built anew, as in the full pack: one smooth skin over their bones, the hen russet with a black tail and feathered wings that flap.
+- All their clips are new: the rabbit hops, the hen's head bobs as she walks, both shut their eyes to sleep, lying they rest on the ground, and no leg or neck folds into the body.
+- The rail fence has three split rails on capped posts.
+- The skeletons' bones are new: animations of your own made on 1.x's need retargeting.
+
+1.2.2 (17 Nov 2026)
+- The credit line links the full pack's page, where this sample is now its demo download.
+
+1.2.1 (16 Nov 2026)
+- Lying down is one movement, front then back, the legs tucked under; asleep, the rabbit lays its head down and the hen tucks hers in.
+- Animal.cs (Unity) walks its animal round what stands in its way and keeps it out of water.
+- The rabbit's neck ends where its head begins.
+- In the demo, H always puts the guide away.
+
+1.2.0 (14 Nov 2026)
+- The rabbit's neck grows out of its body as one skin, and eating it lowers its head to the grass without the neck folding over.
+- The demo's guide (Help) is a panel under the view's title.
+- The props' store image shows them on meadow green.
+
+1.1.0
+- The rabbit, hen and props in the full pack's stylized look, pines behind the fence.

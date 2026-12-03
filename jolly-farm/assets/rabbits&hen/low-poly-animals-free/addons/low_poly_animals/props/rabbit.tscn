@@ -1,0 +1,380 @@
+[gd_scene load_steps=33 format=3]
+
+[ext_resource type="PackedScene" path="res://addons/low_poly_animals/models/rabbit_model.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.1833, 0.1935, 0.1713)
+
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(0.1646, 0.1896, 0.1540)
+
+[sub_resource type="BoxShape3D" id="box2"]
+size = Vector3(0.1420, 0.1098, 0.1442)
+
+[sub_resource type="BoxShape3D" id="box3"]
+size = Vector3(0.0074, 0.0195, 0.0484)
+
+[sub_resource type="BoxShape3D" id="box4"]
+size = Vector3(0.0050, 0.0167, 0.0422)
+
+[sub_resource type="BoxShape3D" id="box5"]
+size = Vector3(0.1182, 0.1295, 0.1391)
+
+[sub_resource type="BoxShape3D" id="box6"]
+size = Vector3(0.0393, 0.0701, 0.0539)
+
+[sub_resource type="BoxShape3D" id="box7"]
+size = Vector3(0.0399, 0.0511, 0.0589)
+
+[sub_resource type="BoxShape3D" id="box8"]
+size = Vector3(0.0391, 0.0455, 0.0428)
+
+[sub_resource type="BoxShape3D" id="box9"]
+size = Vector3(0.0354, 0.0215, 0.0130)
+
+[sub_resource type="BoxShape3D" id="box10"]
+size = Vector3(0.0579, 0.1393, 0.0972)
+
+[sub_resource type="BoxShape3D" id="box11"]
+size = Vector3(0.0671, 0.1312, 0.0917)
+
+[sub_resource type="BoxShape3D" id="box12"]
+size = Vector3(0.0558, 0.1185, 0.0383)
+
+[sub_resource type="BoxShape3D" id="box13"]
+size = Vector3(0.0506, 0.0305, 0.0186)
+
+[sub_resource type="BoxShape3D" id="box14"]
+size = Vector3(0.0393, 0.0701, 0.0539)
+
+[sub_resource type="BoxShape3D" id="box15"]
+size = Vector3(0.0399, 0.0511, 0.0589)
+
+[sub_resource type="BoxShape3D" id="box16"]
+size = Vector3(0.0391, 0.0455, 0.0428)
+
+[sub_resource type="BoxShape3D" id="box17"]
+size = Vector3(0.0354, 0.0215, 0.0130)
+
+[sub_resource type="BoxShape3D" id="box18"]
+size = Vector3(0.0576, 0.1393, 0.0972)
+
+[sub_resource type="BoxShape3D" id="box19"]
+size = Vector3(0.0671, 0.1362, 0.0917)
+
+[sub_resource type="BoxShape3D" id="box20"]
+size = Vector3(0.0558, 0.1185, 0.0383)
+
+[sub_resource type="BoxShape3D" id="box21"]
+size = Vector3(0.0506, 0.0305, 0.0186)
+
+[sub_resource type="BoxShape3D" id="box22"]
+size = Vector3(0.0548, 0.0706, 0.0356)
+
+[sub_resource type="BoxShape3D" id="box23"]
+size = Vector3(0.0200, 0.0257, 0.0181)
+
+[sub_resource type="BoxShape3D" id="box24"]
+size = Vector3(0.0200, 0.0257, 0.0181)
+
+[sub_resource type="BoxShape3D" id="box25"]
+size = Vector3(0.0521, 0.0550, 0.1223)
+
+[sub_resource type="BoxShape3D" id="box26"]
+size = Vector3(0.0521, 0.0550, 0.1223)
+
+[sub_resource type="BoxShape3D" id="box27"]
+size = Vector3(0.0630, 0.0694, 0.0649)
+
+[sub_resource type="BoxShape3D" id="box28"]
+size = Vector3(0.0850, 0.0830, 0.0709)
+
+[sub_resource type="BoxShape3D" id="box29"]
+size = Vector3(0.0942, 0.1122, 0.0136)
+
+[sub_resource type="BoxShape3D" id="box30"]
+size = Vector3(0.0227, 0.0366, 0.0235)
+
+[node name="rabbit" instance=ExtResource("1")]
+
+[node name="hips" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "hips"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/hips"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/hips/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.99680, -0.07754, 0.00000, 0.07754, -0.99680, 0.00000, 0.03580, 0.02940)
+shape = SubResource("box0")
+
+[node name="spine" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "spine"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/spine"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/spine/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, 0.00002, -0.99998, 0.00000, 0.99998, 0.00002, 0.00000, 0.02090, 0.01600)
+shape = SubResource("box1")
+
+[node name="chest" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "chest"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/chest"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/chest/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.49126, -0.87093, 0.00000, 0.87093, -0.49126, 0.00000, 0.01900, -0.00140)
+shape = SubResource("box2")
+
+[node name="neck" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "neck"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/neck"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/neck/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.59561, 0.80334, 0.00000, -0.80334, -0.59561, -0.04870, 0.00860, -0.01260)
+shape = SubResource("box3")
+
+[node name="neck2" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "neck2"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/neck2"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/neck2/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.39245, 0.91984, 0.00000, -0.91984, -0.39245, -0.04270, 0.00700, -0.00380)
+shape = SubResource("box4")
+
+[node name="head" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "head"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/head"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/head/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, -0.36620, -0.93047, 0.00000, 0.93047, -0.36620, 0.00000, 0.03510, -0.03230)
+shape = SubResource("box5")
+
+[node name="leg_fl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "leg_fl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/leg_fl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/leg_fl/Collision"]
+transform = Transform3D(0.99856, -0.04838, 0.02302, 0.04838, 0.62979, -0.77524, 0.02302, 0.77524, 0.63123, 0.00060, 0.02210, -0.00020)
+shape = SubResource("box6")
+
+[node name="shin_fl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "shin_fl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/shin_fl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/shin_fl/Collision"]
+transform = Transform3D(0.95795, 0.17893, -0.22431, -0.17893, -0.23865, -0.95450, -0.22431, 0.95450, -0.19660, 0.00180, 0.01320, 0.00190)
+shape = SubResource("box7")
+
+[node name="foot_fl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "foot_fl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/foot_fl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/foot_fl/Collision"]
+transform = Transform3D(0.98966, 0.08734, -0.11376, -0.08734, -0.26202, -0.96103, -0.11376, 0.96103, -0.25168, -0.00110, 0.01930, -0.00330)
+shape = SubResource("box8")
+
+[node name="toe_fl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "toe_fl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/toe_fl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/toe_fl/Collision"]
+transform = Transform3D(-0.60778, 0.44956, -0.65470, -0.44956, -0.87438, -0.18306, -0.65470, 0.18306, 0.73340, -0.00670, 0.02090, -0.00810)
+shape = SubResource("box9")
+
+[node name="leg_bl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "leg_bl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/leg_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/leg_bl/Collision"]
+transform = Transform3D(0.73733, -0.25897, 0.62391, 0.25897, -0.74462, -0.61513, 0.62391, 0.61513, -0.48195, 0.01060, 0.03040, 0.00890)
+shape = SubResource("box10")
+
+[node name="shin_bl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "shin_bl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/shin_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/shin_bl/Collision"]
+transform = Transform3D(0.99969, -0.02335, 0.00834, 0.02335, 0.77377, -0.63301, 0.00834, 0.63301, 0.77407, -0.00080, 0.03880, 0.00350)
+shape = SubResource("box11")
+
+[node name="foot_bl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "foot_bl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/foot_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/foot_bl/Collision"]
+transform = Transform3D(0.94529, 0.10146, -0.31006, -0.10146, -0.81178, -0.57494, -0.31006, 0.57494, -0.75706, -0.00290, 0.04160, -0.01060)
+shape = SubResource("box12")
+
+[node name="toe_bl" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "toe_bl"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/toe_bl"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/toe_bl/Collision"]
+transform = Transform3D(-0.62000, 0.07866, -0.78066, -0.07866, -0.99619, -0.03791, -0.78066, 0.03791, 0.62381, -0.00130, 0.06720, -0.00570)
+shape = SubResource("box13")
+
+[node name="leg_fr" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "leg_fr"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/leg_fr"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/leg_fr/Collision"]
+transform = Transform3D(0.99856, 0.04838, -0.02302, -0.04838, 0.62979, -0.77524, -0.02302, 0.77524, 0.63123, -0.00060, 0.02210, -0.00020)
+shape = SubResource("box14")
+
+[node name="shin_fr" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "shin_fr"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/shin_fr"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/shin_fr/Collision"]
+transform = Transform3D(0.95795, -0.17893, 0.22431, 0.17893, -0.23865, -0.95450, 0.22431, 0.95450, -0.19660, -0.00180, 0.01320, 0.00190)
+shape = SubResource("box15")
+
+[node name="foot_fr" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "foot_fr"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/foot_fr"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/foot_fr/Collision"]
+transform = Transform3D(0.98966, -0.08734, 0.11376, 0.08734, -0.26202, -0.96103, 0.11376, 0.96103, -0.25168, 0.00110, 0.01930, -0.00330)
+shape = SubResource("box16")
+
+[node name="toe_fr" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "toe_fr"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/toe_fr"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/toe_fr/Collision"]
+transform = Transform3D(-0.60778, -0.44956, 0.65470, 0.44956, -0.87438, -0.18306, 0.65470, 0.18306, 0.73340, 0.00670, 0.02090, -0.00810)
+shape = SubResource("box17")
+
+[node name="leg_br" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "leg_br"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/leg_br"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/leg_br/Collision"]
+transform = Transform3D(0.73733, 0.25897, -0.62391, -0.25897, -0.74462, -0.61513, -0.62391, 0.61513, -0.48195, -0.01070, 0.03040, 0.00900)
+shape = SubResource("box18")
+
+[node name="shin_br" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "shin_br"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/shin_br"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/shin_br/Collision"]
+transform = Transform3D(0.99969, 0.02335, -0.00834, -0.02335, 0.77377, -0.63301, -0.00834, 0.63301, 0.77407, 0.00090, 0.04070, 0.00500)
+shape = SubResource("box19")
+
+[node name="foot_br" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "foot_br"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/foot_br"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/foot_br/Collision"]
+transform = Transform3D(0.94529, -0.10146, 0.31006, 0.10146, -0.81178, -0.57494, 0.31006, 0.57494, -0.75706, 0.00290, 0.04160, -0.01060)
+shape = SubResource("box20")
+
+[node name="toe_br" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "toe_br"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/toe_br"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/toe_br/Collision"]
+transform = Transform3D(-0.62000, -0.07866, 0.78066, 0.07866, -0.99619, -0.03791, 0.78066, 0.03791, 0.62381, 0.00130, 0.06720, -0.00570)
+shape = SubResource("box21")
+
+[node name="jaw" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "jaw"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/jaw"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/jaw/Collision"]
+transform = Transform3D(0.30451, -0.20321, 0.93066, 0.20321, -0.94085, -0.27192, 0.93066, 0.27192, -0.24536, -0.00470, 0.03050, -0.00510)
+shape = SubResource("box22")
+
+[node name="lid_l" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "lid_l"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/lid_l"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/lid_l/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, 0.00002, 0.99998, 0.00000, -0.99998, 0.00002, -0.00320, 0.00370, -0.00030)
+shape = SubResource("box23")
+
+[node name="lid_r" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "lid_r"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/lid_r"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/lid_r/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, 0.00000, 0.00002, 0.99998, 0.00000, -0.99998, 0.00002, 0.00320, 0.00370, -0.00030)
+shape = SubResource("box24")
+
+[node name="ear_l" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "ear_l"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/ear_l"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/ear_l/Collision"]
+transform = Transform3D(0.95007, -0.26215, -0.16922, 0.26215, 0.37655, 0.88850, -0.16922, -0.88850, 0.42648, -0.00160, 0.05630, 0.00120)
+shape = SubResource("box25")
+
+[node name="ear_r" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "ear_r"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/ear_r"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/ear_r/Collision"]
+transform = Transform3D(0.95007, 0.26215, 0.16922, -0.26215, 0.37655, 0.88850, 0.16922, -0.88850, 0.42648, 0.00160, 0.05630, 0.00120)
+shape = SubResource("box26")
+
+[node name="tail" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "tail"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/tail"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/tail/Collision"]
+transform = Transform3D(1.00000, 0.00000, 0.00000, -0.00000, 0.90241, 0.43089, 0.00000, -0.43089, 0.90241, 0.00000, 0.02880, -0.00070)
+shape = SubResource("box27")
+
+[node name="belly_f" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "belly_f"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/belly_f"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/belly_f/Collision"]
+transform = Transform3D(0.85388, -0.51406, 0.08163, 0.51406, 0.80827, -0.28717, 0.08163, 0.28717, 0.95440, -0.00540, 0.00740, 0.00970)
+shape = SubResource("box28")
+
+[node name="belly_m" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "belly_m"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/belly_m"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/belly_m/Collision"]
+transform = Transform3D(0.80281, -0.59610, 0.01313, 0.59610, 0.80193, -0.03968, 0.01313, 0.03968, 0.99913, -0.00450, 0.00630, -0.00940)
+shape = SubResource("box29")
+
+[node name="belly_b" type="BoneAttachment3D" parent="rabbit/Skeleton3D"]
+bone_name = "belly_b"
+
+[node name="Collision" type="StaticBody3D" parent="rabbit/Skeleton3D/belly_b"]
+
+[node name="Box" type="CollisionShape3D" parent="rabbit/Skeleton3D/belly_b/Collision"]
+transform = Transform3D(0.21700, -0.62044, 0.75372, 0.62044, -0.50853, -0.59724, 0.75372, 0.59724, 0.27447, -0.00660, 0.01450, 0.00500)
+shape = SubResource("box30")
+
+[node name="AnimationPlayer" parent="."]
+autoplay = "idle"

@@ -6,7 +6,7 @@ const JUMP_VELOCITY = 4.5
 var dir:=Vector2.RIGHT
 var a=0
 @onready var animation_player: AnimationPlayer = $Cow/AnimationPlayer
-@onready var rest: Timer = $rest
+
 func _ready() -> void:
 	pick_direction()
 func pick_direction():
