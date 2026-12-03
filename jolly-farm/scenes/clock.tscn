@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bfu24rqt1sk30"]
+
+[ext_resource type="Texture2D" uid="uid://ch8tdqis2kl5q" path="res://icon.svg" id="1_vlc7k"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y58p0"]
+albedo_texture = ExtResource("1_vlc7k")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_1vivr"]
+material = SubResource("StandardMaterial3D_y58p0")
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1296326594]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=736010158]
+transform = Transform3D(0.39718488, 0, -0.9177386, 0, 1, 0, 0.9177386, 0, 0.39718488, 0, 0, 0)
+mesh = SubResource("QuadMesh_1vivr")

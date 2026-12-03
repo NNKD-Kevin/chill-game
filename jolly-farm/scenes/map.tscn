@@ -17,16 +17,13 @@
 [ext_resource type="PackedScene" uid="uid://djte75u8ncnwo" path="res://assets/Grass_02.fbx" id="17_c70he"]
 [ext_resource type="PackedScene" uid="uid://dofu3ob5kb4or" path="res://scenes/pig.tscn" id="19_6k6j1"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hrmi8"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+[sub_resource type="Sky" id="Sky_m335s"]
 
-[sub_resource type="Sky" id="Sky_4xfga"]
-sky_material = SubResource("ProceduralSkyMaterial_hrmi8")
-
-[sub_resource type="Environment" id="Environment_paxxb"]
+[sub_resource type="Environment" id="Environment_m335s"]
 background_mode = 2
-sky = SubResource("Sky_4xfga")
+sky = SubResource("Sky_m335s")
+ambient_light_sky_contribution = 0.06
+fog_sky_affect = 0.178
 
 [sub_resource type="MultiMesh" id="MultiMesh_mo32q"]
 transform_format = 1
@@ -37,13 +34,8 @@ buffer = PackedFloat32Array(0.2989194, -0.035329763, 0, 124.78508, 0.035321135, 
 [node name="Node3D" type="Node3D" unique_id=448322730]
 script = ExtResource("1_mo32q")
 
-[node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("2_6k6j1")]
-transform = Transform3D(1, 0, 0, 0, 0.9848078, 0.1736482, 0, -0.1736482, 0.9848078, 0, 0, 0)
-can_sprint = true
-can_freefly = true
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=482940842]
-environment = SubResource("Environment_paxxb")
+environment = SubResource("Environment_m335s")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1152599517]
 transform = Transform3D(1, 0, 0, 0, 0.9848077, 0.17364818, 0, -0.17364818, 0.9848077, 0, 0, 0)
@@ -200,3 +192,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.49587, 0.5000001, 3.688266
 
 [node name="chicken2" parent="." unique_id=119503893 instance=ExtResource("16_c70he")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.747004, 0.5000001, 1.9427488)
+[node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("2_6k6j1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.827759, 0.6312505, -68.75806)
+can_sprint = true
+can_freefly = true
+
