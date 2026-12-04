@@ -1,12 +1,13 @@
 [gd_scene format=3 uid="uid://xrmbixue36vb"]
 
-[ext_resource type="Script" uid="uid://c27bevj55jeel" path="res://scenes/wheat.gd" id="1_ggew3"]
+[ext_resource type="Script" uid="uid://c27bevj55jeel" path="res://scripts/corn.gd" id="1_ggew3"]
 [ext_resource type="PackedScene" uid="uid://dmdx3i8cjti4s" path="res://assets/Crops_Stuff/Crops_Stuff/FBX/Dirt.fbx" id="1_w6dv5"]
 [ext_resource type="PackedScene" uid="uid://dfw6a8i3bficg" path="res://assets/Crops_Stuff/Crops_Stuff/FBX/CornSmall_single.fbx" id="2_geptb"]
 [ext_resource type="PackedScene" uid="uid://b72vfywen7srj" path="res://assets/Crops_Stuff/Crops_Stuff/FBX/CornMiddle_single.fbx" id="3_ggew3"]
 [ext_resource type="PackedScene" uid="uid://h2558vsdf7mb" path="res://assets/Crops_Stuff/Crops_Stuff/FBX/CornBig_single.fbx" id="4_0y3e8"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1vivr"]
+size = Vector3(0.103027344, 0.7694702, 0.08081055)
 
 [node name="Wheat" type="Node3D" unique_id=1867702183]
 script = ExtResource("1_ggew3")
@@ -14,7 +15,7 @@ script = ExtResource("1_ggew3")
 [node name="Area3D" type="Area3D" parent="." unique_id=1294658863]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=248210151]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.013916016, 0.3847351, -0.084106445)
 shape = SubResource("BoxShape3D_1vivr")
 
 [node name="Dirt" parent="." unique_id=1826467636 instance=ExtResource("1_w6dv5")]
@@ -31,3 +32,6 @@ visible = false
 [node name="CornBig_single" parent="Dirt" unique_id=1883449267 instance=ExtResource("4_0y3e8")]
 transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
 visible = false
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]

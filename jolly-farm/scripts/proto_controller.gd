@@ -17,7 +17,7 @@ var viewpoint_index=2
 @export var can_jump : bool = true
 @export var can_sprint : bool = false
 @export var can_freefly : bool = false
-
+var has_water=false
 @export_group("Speeds")
 ## Look around rotation speed.
 @export var look_speed : float = 0.002
@@ -56,7 +56,7 @@ var mouse_captured : bool = false
 var look_rotation : Vector2
 var move_speed : float = 0.0
 var freeflying : bool = false
-
+var holding_water=false
 ## IMPORTANT REFERENCES
 @onready var head: Node3D = $Head
 @onready var collider: CollisionShape3D = $Collider
@@ -187,6 +187,8 @@ func switch_item_to(item):
 		holding_item.visible=true
 	else:
 		holding_item=null
+	holding_water=holding_item==watering_can
+	if has_water:has_water=holding_water
 	Global.light_on=hanging_lantern.visible
 ## Checks if some Input Actions haven't been created.
 ## Disables functionality accordingly.
