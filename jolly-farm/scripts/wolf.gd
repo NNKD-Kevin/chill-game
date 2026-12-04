@@ -42,15 +42,12 @@ func _physics_process(delta: float) -> void:
 	var collision=move_and_collide(velocity*delta)
 	if collision and collision.get_normal().y<1:
 		var collider=collision.get_collider()
-		if collider!=wolf and (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=15:
+		if collider!=wolf and (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=15 and collider!=CharacterBody3D:
 			if check=='none':
 				check='right'
-				print('duynon1')
 			elif check=='right' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
 				check='left'
-				print('duynon2')
 			elif check=='left' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
 				check='right'
-				print('duynon3')
 	last_position=position
 	last_rotation=rotation.y
