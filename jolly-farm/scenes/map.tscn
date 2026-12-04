@@ -16,7 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://b52lu7r3y3y33" path="res://scenes/cow.tscn" id="11_mlgqr"]
 [ext_resource type="ArrayMesh" uid="uid://c058nloahl85j" path="res://assets/Ultimate Nature Pack by Quaternius/OBJ/Bush_2.obj" id="11_sq6bu"]
 [ext_resource type="PackedScene" uid="uid://bn2my536w11hn" path="res://scenes/wolf.tscn" id="12_4b7dj"]
-[ext_resource type="PackedScene" uid="uid://oy1qrvi0rnlj" path="res://assets/Mud_01.fbx" id="12_n1psn"]
+[ext_resource type="PackedScene" uid="uid://xrmbixue36vb" path="res://scenes/wheat.tscn" id="15_4b7dj"]
 [ext_resource type="PackedScene" uid="uid://qsp1qvasfpbb" path="res://assets/Farm Buildings by Quaternius/FBX/Well.fbx" id="15_c00ee"]
 [ext_resource type="PackedScene" uid="uid://dd7mnasfsr6fn" path="res://scenes/chicken.tscn" id="16_c70he"]
 [ext_resource type="PackedScene" uid="uid://clt527jyln72y" path="res://assets/Box_01.fbx" id="16_p7tei"]
@@ -197,35 +197,83 @@ metadata/_edit_lock_ = true
 
 [node name="Grass_02" parent="." unique_id=284575569 instance=ExtResource("17_c70he")]
 
-[node name="Muds" type="CSGCombiner3D" parent="." unique_id=1224345960]
+[node name="Dirts" type="CSGCombiner3D" parent="." unique_id=1224345960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.56703, 0.505, -3.1482449)
 
-[node name="Mud_01" parent="Muds" unique_id=1658310312 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36312866, 0, -0.05093336)
+[node name="Wheat" parent="Dirts" unique_id=1867702183 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0928612, 0.02563119, 10.4688015)
 
-[node name="Mud_02" parent="Muds" unique_id=1573556394 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36312866, 0, 3.804275)
+[node name="Wheat2" parent="Dirts" unique_id=269218381 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0928612, 0.02563119, 11.590462)
 
-[node name="Mud_03" parent="Muds" unique_id=469253012 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36312866, 0, 7.7579837)
+[node name="Wheat3" parent="Dirts" unique_id=1018841799 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0928612, 0.02563119, 12.703689)
 
-[node name="Mud_04" parent="Muds" unique_id=677945415 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1984253, 0, 7.7579837)
+[node name="Wheat4" parent="Dirts" unique_id=1980328409 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0928612, 0.02563119, 13.820656)
 
-[node name="Mud_05" parent="Muds" unique_id=1776865636 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1984253, 0, 3.855804)
+[node name="Wheat5" parent="Dirts" unique_id=1603900211 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0928612, 0.02563119, 14.926924)
 
-[node name="Mud_06" parent="Muds" unique_id=1427303264 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1984253, 0, 0.060069084)
+[node name="Wheat6" parent="Dirts" unique_id=1648604198 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.227749, 0.02563119, 14.926924)
 
-[node name="Mud_07" parent="Muds" unique_id=1246622270 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.124018, 0, 0.060069084)
+[node name="Wheat7" parent="Dirts" unique_id=22773469 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.227749, 0.02563119, 13.80683)
 
-[node name="Mud_08" parent="Muds" unique_id=2116042709 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.124018, 0, 3.9605336)
+[node name="Wheat8" parent="Dirts" unique_id=152645839 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.227749, 0.02563119, 12.703473)
 
-[node name="Mud_09" parent="Muds" unique_id=1330346513 instance=ExtResource("12_n1psn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.124018, 0, 7.884647)
+[node name="Wheat9" parent="Dirts" unique_id=340786897 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.227749, 0.02563119, 11.588887)
+
+[node name="Wheat10" parent="Dirts" unique_id=36581541 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.227749, 0.02563119, 10.445311)
+
+[node name="Wheat11" parent="Dirts" unique_id=1423553077 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3020573, 0.02563119, 10.445311)
+
+[node name="Wheat12" parent="Dirts" unique_id=237121046 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3020573, 0.02563119, 11.5564165)
+
+[node name="Wheat13" parent="Dirts" unique_id=1916100737 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3020573, 0.02563119, 12.691042)
+
+[node name="Wheat14" parent="Dirts" unique_id=791918846 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3020573, 0.02563119, 13.764843)
+
+[node name="Wheat15" parent="Dirts" unique_id=572958639 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3020573, 0.02563119, 14.900634)
+
+[node name="Wheat16" parent="Dirts" unique_id=1543986130 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.431429, 0.02563119, 14.900634)
+
+[node name="Wheat17" parent="Dirts" unique_id=72744403 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.431429, 0.02563119, 13.760578)
+
+[node name="Wheat18" parent="Dirts" unique_id=1049598682 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.431429, 0.02563119, 12.624606)
+
+[node name="Wheat19" parent="Dirts" unique_id=83405768 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.431429, 0.02563119, 11.539387)
+
+[node name="Wheat20" parent="Dirts" unique_id=1032732659 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.431429, 0.02563119, 10.398492)
+
+[node name="Wheat21" parent="Dirts" unique_id=2066811059 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5453625, 0.02563119, 10.398492)
+
+[node name="Wheat22" parent="Dirts" unique_id=1280807110 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5453625, 0.02563119, 11.547266)
+
+[node name="Wheat23" parent="Dirts" unique_id=1555842477 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5453625, 0.02563119, 12.616388)
+
+[node name="Wheat24" parent="Dirts" unique_id=1463110829 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5453625, 0.02563119, 13.742268)
+
+[node name="Wheat25" parent="Dirts" unique_id=386430443 instance=ExtResource("15_4b7dj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5453625, 0.02563119, 14.879049)
 
 [node name="Well" parent="." unique_id=747202283 instance=ExtResource("15_c00ee")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.28066, 0.50718415, 20.227512)
@@ -261,7 +309,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.49587, 0.5000001, 3.688266
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.747004, 0.5000001, 1.9427488)
 
 [node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("2_6k6j1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.827759, 0.6312505, -68.75806)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.827759, 0.6312505, 18.458412)
 can_sprint = true
 can_freefly = true
 
