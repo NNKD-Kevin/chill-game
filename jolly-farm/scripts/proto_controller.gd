@@ -95,6 +95,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		else:
 			disable_freefly()
 func _process(delta: float) -> void:
+	Global.player_x=position.x
+	Global.player_z=position.z
 	var look_input:=Input.get_vector(input_look_left,input_look_right,input_look_up,input_look_down)
 	if look_input!=Vector2.ZERO:
 		rotate_look(look_input * key_look_speed / look_speed * delta)
@@ -184,6 +186,7 @@ func switch_item_to(item):
 		holding_item.visible=true
 	else:
 		holding_item=null
+	Global.light_on=hanging_lantern.visible
 ## Checks if some Input Actions haven't been created.
 ## Disables functionality accordingly.
 func check_input_mappings():

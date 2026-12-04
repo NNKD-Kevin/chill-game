@@ -13,4 +13,3 @@ func _ready() -> void:
 		body.add_child(col)
 		add_child(body)
 		body.transform = xform
-		col.position.y = shape.height / 2.0

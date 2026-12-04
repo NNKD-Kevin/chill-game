@@ -15,6 +15,7 @@
 [ext_resource type="ArrayMesh" uid="uid://qfdxewejsruv" path="res://assets/Ultimate Nature Pack by Quaternius/OBJ/Grass_2.obj" id="11_6k6j1"]
 [ext_resource type="PackedScene" uid="uid://b52lu7r3y3y33" path="res://scenes/cow.tscn" id="11_mlgqr"]
 [ext_resource type="ArrayMesh" uid="uid://c058nloahl85j" path="res://assets/Ultimate Nature Pack by Quaternius/OBJ/Bush_2.obj" id="11_sq6bu"]
+[ext_resource type="PackedScene" uid="uid://bn2my536w11hn" path="res://scenes/wolf.tscn" id="12_4b7dj"]
 [ext_resource type="PackedScene" uid="uid://oy1qrvi0rnlj" path="res://assets/Mud_01.fbx" id="12_n1psn"]
 [ext_resource type="PackedScene" uid="uid://qsp1qvasfpbb" path="res://assets/Farm Buildings by Quaternius/FBX/Well.fbx" id="15_c00ee"]
 [ext_resource type="PackedScene" uid="uid://dd7mnasfsr6fn" path="res://scenes/chicken.tscn" id="16_c70he"]
@@ -24,10 +25,10 @@
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_6k6j1"]
 rayleigh_coefficient = 0.64
-rayleigh_color = Color(0.24463853, 0.7137495, 0.9074374, 1)
+rayleigh_color = Color(0.36078432, 0.7764706, 1, 1)
 turbidity = 5.0
 sun_disk_scale = 12.35
-ground_color = Color(0.019002166, 0.18937302, 0.22610626, 1)
+ground_color = Color(0.17382452, 0.6890468, 0.8106078, 1)
 energy_multiplier = 4.0
 
 [sub_resource type="Sky" id="Sky_m335s"]
@@ -263,5 +264,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.747004, 0.5000001, 1.94274
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.827759, 0.6312505, -68.75806)
 can_sprint = true
 can_freefly = true
+
+[node name="wolf" parent="." unique_id=684052356 instance=ExtResource("12_4b7dj")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 10.497299, 0.5, -24.027328)
 
 [editable path="Terrain"]

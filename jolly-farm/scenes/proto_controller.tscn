@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://bi5wd5mysmt5q" path="res://scripts/proto_controller.gd" id="1_caisl"]
 [ext_resource type="Texture2D" uid="uid://dvf18cq7ei1r1" path="res://assets/Farm_Girl_1.png" id="2_tnf2d"]
 [ext_resource type="PackedScene" uid="uid://c05y8rfd0p7g4" path="res://assets/WateringCan_01.fbx" id="3_h1xqo"]
-[ext_resource type="PackedScene" uid="uid://bfu24rqt1sk30" path="res://scenes/clock.tscn" id="4_wuc7f"]
 [ext_resource type="PackedScene" uid="uid://bdas6mkllwqss" path="res://assets/SharedWorldProps/SharedWorldProps/fbx/hanging_lantern.fbx" id="5_ooc1m"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iof21"]
@@ -396,11 +395,9 @@ mesh = SubResource("ArrayMesh_h1xqo")
 surface_material_override/0 = SubResource("StandardMaterial3D_wuc7f")
 surface_material_override/1 = SubResource("StandardMaterial3D_ooc1m")
 
-[node name="CharacterBody3D" parent="." unique_id=1296326594 instance=ExtResource("4_wuc7f")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.330814, 2.2879977, -4.0969486)
-
 [node name="hanging_lantern" parent="." unique_id=1662208907 instance=ExtResource("5_ooc1m")]
 transform = Transform3D(0.2829102, 0, -0.9591464, 0, 1, 0, 0.9591464, 0, 0.2829102, -0.40256143, 0.6284548, -0.009807467)
+visible = false
 
 [node name="OmniLight3D" type="OmniLight3D" parent="hanging_lantern" unique_id=183840830]
 transform = Transform3D(-0.40496805, 0, 0.914331, 0, 1, 0, -0.914331, 0, -0.40496805, 0.012373529, 0.5479144, 0.008061945)
