@@ -11,6 +11,9 @@ var last_position=Vector3(0,0,0)
 var last_rotation=0
 
 @onready var animation_player: AnimationPlayer = $wolf_alpha/AnimationPlayer
+func _ready() -> void:
+	animation_player.play('Armature|aggressive')
+	set_physics_process(false)
 
 
 func _physics_process(delta: float) -> void:
@@ -54,3 +57,7 @@ func _physics_process(delta: float) -> void:
 			get_tree().change_scene_to_file("res://scenes/defeat.tscn")
 	last_position=position
 	last_rotation=rotation.y
+
+
+func _on_animation_player_animation_finished(anim_name: StringName) -> void:
+	set_physics_process(true)
