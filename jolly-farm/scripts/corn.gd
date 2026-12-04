@@ -1,0 +1,32 @@
+extends Node3D
+
+var watered=false
+@onready var corn_small_single: Node3D = $Dirt/CornSmall_single
+@onready var corn_middle_single: Node3D = $Dirt/CornMiddle_single
+@onready var corn_big_single: Node3D = $Dirt/CornBig_single
+@onready var stages=[corn_small_single,corn_middle_single,corn_big_single]
+@onready var stage=-1
+var touching=false
+var farmer=null
+func _on_area_3d_body_entered(body: Node3D) -> void:
+	if body is player:
+		touching=true
+		print('enter')
+		farmer=body
+
+func _on_area_3d_body_exited(body: Node3D) -> void:
+	if body is player:
+		touching=false
+		print('leave')
+func _input(event: InputEvent) -> void:
+	if touching and farmer.has_water and not watered and stage<3:
+		watered=true
+		farmer.has_water=false
+		grow()
+func grow():
+	stage+=1
+	for i in stages:
+		i.visible=false
+	stages[stage].visible=true
+	
+	
