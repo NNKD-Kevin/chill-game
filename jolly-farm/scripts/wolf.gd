@@ -1,11 +1,14 @@
 extends CharacterBody3D
+class_name wolf
 
 const SPEED = 50
 const TURN_SPEED=2
 const JUMP_VELOCITY = 4.5
 var dir:=Vector2.RIGHT
 var speed_modifier=0.75
-
+var check='none'
+var last_position=Vector3(0,0,0)
+var last_rotation=0
 
 @onready var animation_player: AnimationPlayer = $wolf_alpha/AnimationPlayer
 
@@ -19,7 +22,13 @@ func _physics_process(delta: float) -> void:
 		animation_player.play('Armature|walk')
 		if (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=15:
 			dir=Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)
+			if check=='right':
+				dir=dir.rotated(deg_to_rad(90.0))
+			elif check=='left':
+				dir=dir.rotated(deg_to_rad(-90.0))
+				
 		else:
+			check='none'
 			dir=Vector2(Global.player_x,Global.player_z)-Vector2(position.x,position.z)
 		speed_modifier=0.75
 	var target_angle := atan2(dir.x, dir.y)
@@ -32,4 +41,16 @@ func _physics_process(delta: float) -> void:
 		
 	var collision=move_and_collide(velocity*delta)
 	if collision and collision.get_normal().y<1:
-		pass
+		var collider=collision.get_collider()
+		if collider!=wolf and (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=15:
+			if check=='none':
+				check='right'
+				print('duynon1')
+			elif check=='right' and last_position.distance_to(position)<(SPEED *speed_modifier*delta) and last_rotation==rotation.y:
+				check='left'
+				print('duynon2')
+			elif check=='left' and last_position.distance_to(position)<(SPEED *speed_modifier*delta) and last_rotation==rotation.y:
+				check='right'
+				print('duynon3')
+	last_position=position
+	last_rotation=rotation.y

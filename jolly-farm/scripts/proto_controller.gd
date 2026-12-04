@@ -1,5 +1,6 @@
 
 extends CharacterBody3D
+class_name player
 @onready var _1_st_person: Camera3D = $"Head/1st Person"
 @onready var _2_nd_person: Camera3D = $"Head/2nd Person"
 @onready var _3_rd_person: Camera3D = $"Head/3rd Person"
