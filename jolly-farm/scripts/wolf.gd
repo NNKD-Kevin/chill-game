@@ -32,8 +32,8 @@ func _physics_process(delta: float) -> void:
 			dir=Vector2(Global.player_x,Global.player_z)-Vector2(position.x,position.z)
 		speed_modifier=0.75
 	var target_angle := atan2(dir.x, dir.y)
-	rotation.y = lerp_angle(rotation.y, target_angle, TURN_SPEED * delta)
-	
+	if check=='none': rotation.y = lerp_angle(rotation.y, target_angle, TURN_SPEED * delta)
+	else: rotation.y=target_angle
 	var forward := Vector3(sin(rotation.y), 0, cos(rotation.y))
 	velocity = forward * SPEED *speed_modifier
 	if not is_on_floor():
@@ -46,10 +46,10 @@ func _physics_process(delta: float) -> void:
 			if check=='none':
 				check='right'
 				print('duynon1')
-			elif check=='right' and last_position.distance_to(position)<(SPEED *speed_modifier*delta) and last_rotation==rotation.y:
+			elif check=='right' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
 				check='left'
 				print('duynon2')
-			elif check=='left' and last_position.distance_to(position)<(SPEED *speed_modifier*delta) and last_rotation==rotation.y:
+			elif check=='left' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
 				check='right'
 				print('duynon3')
 	last_position=position
