@@ -1,7 +1,7 @@
 extends CharacterBody3D
 class_name wolf
 
-const SPEED = 50
+const SPEED = 10
 const TURN_SPEED=2
 const JUMP_VELOCITY = 4.5
 var dir:=Vector2.RIGHT
@@ -9,11 +9,16 @@ var speed_modifier=0.75
 var check='none'
 var last_position=Vector3(0,0,0)
 var last_rotation=0
+@onready var wolf_howl: AudioStreamPlayer3D = $wolf_howl
 
 @onready var animation_player: AnimationPlayer = $wolf_alpha/AnimationPlayer
 func _ready() -> void:
+	Global.new_day.connect(func():queue_free())
 	animation_player.play('Armature|aggressive')
+	wolf_howl.play()
+	animation_player.speed_scale=2
 	set_physics_process(false)
+
 
 
 func _physics_process(delta: float) -> void:
@@ -39,9 +44,6 @@ func _physics_process(delta: float) -> void:
 	else: rotation.y=target_angle
 	var forward := Vector3(sin(rotation.y), 0, cos(rotation.y))
 	velocity = forward * SPEED *speed_modifier
-	if not is_on_floor():
-		velocity += get_gravity() * delta
-		
 	var collision=move_and_collide(velocity*delta)
 	if collision and collision.get_normal().y<1:
 		var collider=collision.get_collider()

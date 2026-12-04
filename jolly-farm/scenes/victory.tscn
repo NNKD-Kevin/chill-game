@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://b41kg4m86lblu"]
+
+[ext_resource type="Script" uid="uid://bquxkl6xb4p1f" path="res://scripts/defeat.gd" id="1_faxov"]
+[ext_resource type="FontFile" uid="uid://cp77r3uske6pu" path="res://assets/Pixelout Personal Use Only.ttf" id="2_hl81x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Defeat" type="Node2D" unique_id=292654979]
+script = ExtResource("1_faxov")
+
+[node name="Panel" type="Panel" parent="." unique_id=2083957175]
+offset_right = 1151.0
+offset_bottom = 647.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_1vivr")
+
+[node name="Label" type="Label" parent="." unique_id=1594625369]
+offset_left = 163.0
+offset_top = 133.0
+offset_right = 959.0
+offset_bottom = 184.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_hl81x")
+theme_override_font_sizes/font_size = 50
+text = "You got a bountiful harvest"
+
+[node name="Label2" type="Label" parent="." unique_id=743565184]
+offset_left = 247.0
+offset_top = 266.0
+offset_right = 1043.0
+offset_bottom = 417.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_hl81x")
+theme_override_font_sizes/font_size = 150
+text = "THE END"

@@ -8,6 +8,9 @@ var watered=false
 @onready var stage=-1
 var touching=false
 var farmer=null
+func _ready() -> void:
+	Global.new_day.connect(func():watered=false)
+
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body is player:
 		touching=true
@@ -19,12 +22,17 @@ func _on_area_3d_body_exited(body: Node3D) -> void:
 		touching=false
 		print('leave')
 func _input(event: InputEvent) -> void:
-	if touching and farmer.has_water and not watered and stage<3:
+	if touching and farmer.has_water and not watered and stage<2:
 		watered=true
 		farmer.has_water=false
 		grow()
 func grow():
 	stage+=1
+	if stage==2:
+		Global.grown_plants+=1
+	if Global.grown_plants>24:
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		get_tree().change_scene_to_file("res://scenes/victory.tscn")
 	for i in stages:
 		i.visible=false
 	stages[stage].visible=true

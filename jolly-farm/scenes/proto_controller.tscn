@@ -402,4 +402,4 @@ visible = false
 [node name="OmniLight3D" type="OmniLight3D" parent="hanging_lantern" unique_id=183840830]
 transform = Transform3D(-0.40496805, 0, 0.914331, 0, 1, 0, -0.914331, 0, -0.40496805, 0.012373529, 0.5479144, 0.008061945)
 light_color = Color(1, 0.90588236, 0.6666667, 1)
-omni_range = 15.0
+omni_range = 16.0

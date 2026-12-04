@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cf718tqwn8nkr"]
 
 [ext_resource type="FontFile" uid="uid://cp77r3uske6pu" path="res://assets/Pixelout Personal Use Only.ttf" id="1_5bdnp"]
-[ext_resource type="Script" uid="uid://bquxkl6xb4p1f" path="res://scenes/defeat.gd" id="1_ycbao"]
+[ext_resource type="Script" uid="uid://bquxkl6xb4p1f" path="res://scripts/defeat.gd" id="1_ycbao"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
 bg_color = Color(0, 0, 0, 1)

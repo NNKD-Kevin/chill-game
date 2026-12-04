@@ -15,7 +15,7 @@
 [ext_resource type="ArrayMesh" uid="uid://qfdxewejsruv" path="res://assets/Ultimate Nature Pack by Quaternius/OBJ/Grass_2.obj" id="11_6k6j1"]
 [ext_resource type="PackedScene" uid="uid://b52lu7r3y3y33" path="res://scenes/cow.tscn" id="11_mlgqr"]
 [ext_resource type="ArrayMesh" uid="uid://c058nloahl85j" path="res://assets/Ultimate Nature Pack by Quaternius/OBJ/Bush_2.obj" id="11_sq6bu"]
-[ext_resource type="PackedScene" uid="uid://bn2my536w11hn" path="res://scenes/wolf.tscn" id="12_4b7dj"]
+[ext_resource type="PackedScene" uid="uid://bdas6mkllwqss" path="res://assets/SharedWorldProps/SharedWorldProps/fbx/hanging_lantern.fbx" id="13_y2ir2"]
 [ext_resource type="PackedScene" uid="uid://xrmbixue36vb" path="res://scenes/wheat.tscn" id="15_4b7dj"]
 [ext_resource type="PackedScene" uid="uid://qsp1qvasfpbb" path="res://assets/Farm Buildings by Quaternius/FBX/Well.fbx" id="15_c00ee"]
 [ext_resource type="PackedScene" uid="uid://dd7mnasfsr6fn" path="res://scenes/chicken.tscn" id="16_c70he"]
@@ -196,6 +196,15 @@ multimesh = SubResource("MultiMesh_2cfcp")
 transform = Transform3D(-0.99497455, 0, -0.10012811, 0, 1, 0, 0.10012811, 0, -0.99497455, 17.050053, 0.50400496, 3.155322)
 metadata/_edit_lock_ = true
 
+[node name="hanging_lantern" parent="BigBarn" unique_id=1662208907 instance=ExtResource("13_y2ir2")]
+transform = Transform3D(-0.99497455, 0, 0.10012811, 0, 1, 0, -0.10012811, 0, -0.99497455, 0.47475433, 8.837505, 0.9053602)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="BigBarn" unique_id=1615075682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49668312, 8.006634, 1.7076697)
+light_color = Color(1, 1, 0.13725491, 1)
+light_energy = 3.0
+omni_range = 30.0
+
 [node name="TowerWindmill" parent="." unique_id=902740251 instance=ExtResource("10_blm8a")]
 transform = Transform3D(-0.9494648, 0, 0.3138735, 0, 1, 0, -0.3138735, 0, -0.9494648, -21.7165, 0.5335658, 46.09732)
 metadata/_edit_lock_ = true
@@ -321,12 +330,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.49587, 0.5000001, 3.688266
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.747004, 0.5000001, 1.9427488)
 
 [node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("2_6k6j1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.827759, 0.6312505, 18.458412)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.141779, 0.6312505, -15.79197)
 can_sprint = true
 can_freefly = true
-
-[node name="wolf" parent="." unique_id=684052356 instance=ExtResource("12_4b7dj")]
-transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 4.534567, 0.5, -24.027328)
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=781091126]
 stream = ExtResource("24_y2ir2")
