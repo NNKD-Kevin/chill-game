@@ -49,5 +49,8 @@ func _physics_process(delta: float) -> void:
 				check='left'
 			elif check=='left' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
 				check='right'
+		if collider is player:
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+			get_tree().change_scene_to_file("res://scenes/defeat.tscn")
 	last_position=position
 	last_rotation=rotation.y
