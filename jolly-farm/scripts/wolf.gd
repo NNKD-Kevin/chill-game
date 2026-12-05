@@ -1,5 +1,5 @@
 extends CharacterBody3D
-class_name wolf
+class_name Wolf
 
 const SPEED = 10
 const TURN_SPEED=2
@@ -44,22 +44,28 @@ func _physics_process(delta: float) -> void:
 	else: rotation.y=target_angle
 	var forward := Vector3(sin(rotation.y), 0, cos(rotation.y))
 	velocity = forward * SPEED *speed_modifier
-	var collision=move_and_collide(velocity*delta)
-	if collision and collision.get_normal().y<1:
-		var collider=collision.get_collider()
-		if collider!=wolf and (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=15 and collider!=CharacterBody3D:
-			if check=='none':
-				check='right'
-			elif check=='right' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
-				check='left'
-			elif check=='left' and last_position.distance_to(position)<(SPEED *speed_modifier*delta):
-				check='right'
+	var collision = move_and_collide(velocity * delta)
+	if collision:
+		var collider = collision.get_collider()
 		if collider is player:
 			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 			get_tree().change_scene_to_file("res://scenes/defeat.tscn")
+			return
+		if collision.get_normal().y < 1 and not collider is CharacterBody3D \
+		and (Vector2(position.x, position.z) - Vector2(Global.player_x, Global.player_z)).length() <= 15:
+			if check == 'none':
+				check = 'right'
+			elif last_position.distance_to(position) < (SPEED * speed_modifier * delta):
+				check = 'left' if check == 'right' else 'right'
 	last_position=position
 	last_rotation=rotation.y
 
 
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 	set_physics_process(true)
+
+
+func _on_area_3d_body_entered(body: Node3D) -> void:
+	if body is player:
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		get_tree().change_scene_to_file("res://scenes/defeat.tscn")
