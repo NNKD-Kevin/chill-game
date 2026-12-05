@@ -1,4 +1,24 @@
 # Fable Farm
 Currently I cannot come up with a better name. Stick with this for now
 
-1.
+## I. What is this project ?
+- This is a 3D cozy farm game made in Godot with a scary twist at night. I made it with my friend [philogamer](https://github.com/philogamer).
+
+## II. Controls
+- WASD to move
+- 1,2,3 to toggle your 3 given items: Watering can, hoe and lantern
+- Watering can is used to water your crop. You refill it at the well behind the house. Crop can be watered once a day.
+- Hoe has no use for now.
+- Lantern is used to create light to see at night and repel wolves.
+- Shift to sprint
+- P to change perspective (1st person, 2nd person, 3rd person)
+
+## III. How to play
+- The objective of the game is to grow a full field of 25 corn plants. You do so by watering them every day. Each plant can only be watered once a day and they will need 3 times watering to fully grow. 
+- At night, there will be a wolf lurking in the dark and hunt you. Keep your light source at all costs.
+
+# IV. AI Disclosure
+- Asking about functions in Godot 3D that we were unawared of.
+- Debugging
+
+# V. Deployment

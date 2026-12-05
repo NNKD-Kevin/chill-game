@@ -334,6 +334,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.747004, 0.5000001, 1.94274
 
 [node name="ProtoController" parent="." unique_id=1260407143 instance=ExtResource("2_6k6j1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.141779, 0.6312505, -15.79197)
+can_sprint = true
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=781091126]
 stream = ExtResource("24_y2ir2")
