@@ -14,13 +14,11 @@ func _ready() -> void:
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body is player:
 		touching=true
-		print('enter')
 		farmer=body
 
 func _on_area_3d_body_exited(body: Node3D) -> void:
 	if body is player:
 		touching=false
-		print('leave')
 func _input(event: InputEvent) -> void:
 	if touching and farmer.has_water and not watered and stage<2:
 		watered=true
