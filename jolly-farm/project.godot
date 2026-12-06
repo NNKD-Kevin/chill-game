@@ -24,9 +24,17 @@ Global="*uid://dftbb58brrifl"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[dotnet]
+
+project/assembly_name="Jolly Farm"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+
+[filesystem]
+
+import/blender/enabled=false
 
 [input]
 
