@@ -16,7 +16,7 @@ script = ExtResource("1_jrowp")
 [node name="wolf_alpha" parent="." unique_id=1951559730 instance=ExtResource("1_xsq4n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.037247896, 1.1920929e-07, -0.16310263)
 
-[node name="Skeleton3D" parent="wolf_alpha/Armature" parent_id_path=PackedInt32Array(1951559730, 185575415) index="0" unique_id=1207537967]
+[node name="Skeleton3D" parent="wolf_alpha/Armature" parent_id_path=PackedInt32Array(1951559730, 345892537) index="0" unique_id=1090386416]
 bones/0/position = Vector3(-0.008785406, 0.010231882, 1.6288792)
 bones/0/rotation = Quaternion(0.03990034, -0.09262776, 0.994896, 0.003183566)
 bones/1/position = Vector3(3.7772e-09, 0.69214284, 1.3011352e-06)
@@ -86,7 +86,7 @@ bones/22/position = Vector3(-1.8353387e-07, 0.50588894, -5.5147007e-09)
 bones/22/rotation = Quaternion(0.4088414, -0.028266098, -0.11233254, 0.90522444)
 bones/22/scale = Vector3(1, 0.9999999, 1)
 
-[node name="AnimationPlayer" parent="wolf_alpha" index="1" unique_id=705770331]
+[node name="AnimationPlayer" parent="wolf_alpha" index="1" unique_id=1465703499]
 autoplay = &"Armature|aggressive"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1274986021]
