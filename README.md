@@ -1,5 +1,6 @@
 # Fable Farm
 Currently I cannot come up with a better name. Stick with this for now
+<img width="347" height="194" alt="image" src="https://github.com/user-attachments/assets/f26a60ad-41e7-4048-9da5-ac4fab2902c2" />
 
 ## I. What is this project ?
 - This is a 3D cozy farm game made in Godot with a scary twist at night. I made it with my friend [philogamer](https://github.com/philogamer).
@@ -17,8 +18,9 @@ Currently I cannot come up with a better name. Stick with this for now
 - The objective of the game is to grow a full field of 25 corn plants. You do so by watering them every day. Each plant can only be watered once a day and they will need 3 times watering to fully grow. 
 - At night, there will be a wolf lurking in the dark and hunt you. Keep your light source at all costs.
 
-# IV. AI Disclosure
+## IV. AI Disclosure
 - Asking about functions in Godot 3D that we were unawared of.
 - Debugging
 
-# V. Deployment
+## V. Deployment
+- https://nnkd-kevin.itch.io/fable-farm
