@@ -28,7 +28,7 @@ func _physics_process(delta: float) -> void:
 		speed_modifier=1.0
 	else:
 		animation_player.play('Armature|walk')
-		if (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=15:
+		if (Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)).length()<=5:
 			dir=Vector2(position.x,position.z)-Vector2(Global.player_x,Global.player_z)
 			if check=='right':
 				dir=dir.rotated(deg_to_rad(90.0))

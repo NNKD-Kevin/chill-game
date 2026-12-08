@@ -3,21 +3,22 @@ extends DirectionalLight3D
 var first_born=false
 var wolf=preload("res://scenes/wolf.tscn")
 var animal=null
-
+var acceleration=0.02
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	rotation.x=180/TAU
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	rotation.x+=delta*0.02
+	rotation.x+=delta*acceleration
+	#acceleration+=delta
 	var a=range(180)
 	if int(rad_to_deg(rotation.x))%360 in a:
 		light_energy=0
 		if first_born:
 			animal=wolf.instantiate()
-			animal.global_position=Vector3(Global.player_x+5,0.8,Global.player_z+5)
+			animal.global_position=Vector3(Global.player_x+randi_range(5,10),0.8,Global.player_z+randi_range(5,10))
 			get_parent().add_child(animal)
 			first_born=false
 			print('new night')

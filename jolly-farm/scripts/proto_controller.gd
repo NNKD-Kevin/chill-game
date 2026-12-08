@@ -7,7 +7,7 @@ class_name player
 @onready var viewpoints=[_1_st_person,_2_nd_person,_3_rd_person]
 var viewpoint_index=2
 @onready var watering_can: Node3D = $WateringCan_01
-@onready var sickle: MeshInstance3D = $Sickle
+@onready var sickle: Node3D = $Sickle
 @onready var hanging_lantern: Node3D = $hanging_lantern
 
 
