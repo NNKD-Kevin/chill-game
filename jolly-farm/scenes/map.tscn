@@ -24,6 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://djte75u8ncnwo" path="res://assets/Grass_02.fbx" id="17_c70he"]
 [ext_resource type="PackedScene" uid="uid://dofu3ob5kb4or" path="res://scenes/pig.tscn" id="19_6k6j1"]
 [ext_resource type="AudioStream" uid="uid://rfyd5t38n53y" path="res://assets/splash.wav" id="24_y2ir2"]
+[ext_resource type="FontFile" uid="uid://cp77r3uske6pu" path="res://assets/Pixelout Personal Use Only.ttf" id="25_4o3w1"]
 [ext_resource type="PackedScene" uid="uid://eji8kqbtyudl" path="res://assets/SharedWorldProps/SharedWorldProps/fbx/market_stall.fbx" id="25_30iet"]
 [ext_resource type="Script" uid="uid://fdtb7gr1niv1" path="res://scripts/clock.gd" id="25_mkblt"]
 [ext_resource type="PackedScene" uid="uid://ub6m40q0itnf" path="res://assets/SharedWorldProps/SharedWorldProps/fbx/farmer.fbx" id="26_mkblt"]
@@ -388,6 +389,18 @@ offset_right = 120.0
 offset_bottom = 635.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_8vrlf")
 
+[node name="Label" type="Label" parent="Control/Item1" unique_id=1120299992]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 36.0
+offset_right = 92.0
+offset_bottom = 71.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("25_4o3w1")
+text = "Watering
+Can"
+horizontal_alignment = 1
+
 [node name="Item2" type="Panel" parent="Control" unique_id=621728837]
 layout_mode = 0
 offset_left = 130.0
@@ -396,6 +409,18 @@ offset_right = 230.0
 offset_bottom = 635.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_8vrlf")
 
+[node name="Label2" type="Label" parent="Control/Item2" unique_id=1137771439]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 36.0
+offset_right = 90.0
+offset_bottom = 71.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("25_4o3w1")
+theme_override_font_sizes/font_size = 18
+text = "Sickle"
+horizontal_alignment = 1
+
 [node name="Item3" type="Panel" parent="Control" unique_id=169558976]
 layout_mode = 0
 offset_left = 240.0
@@ -403,6 +428,18 @@ offset_top = 535.0
 offset_right = 340.0
 offset_bottom = 635.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_8vrlf")
+
+[node name="Label3" type="Label" parent="Control/Item3" unique_id=186655252]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 39.0
+offset_right = 90.0
+offset_bottom = 74.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("25_4o3w1")
+theme_override_font_sizes/font_size = 18
+text = "lantern"
+horizontal_alignment = 1
 
 [node name="Clock" type="Node" parent="Control" unique_id=1546402218]
 script = ExtResource("25_mkblt")

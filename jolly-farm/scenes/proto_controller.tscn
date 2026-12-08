@@ -650,6 +650,7 @@ autoplay = &"idle"
 
 [node name="WateringCan_01" parent="." unique_id=909905681 instance=ExtResource("3_h1xqo")]
 transform = Transform3D(-0.9862502, 0, -0.165259, 0, 1, 0, 0.165259, 0, -0.9862502, -0.39825138, 0.87657607, -0.042190492)
+visible = false
 
 [node name="hanging_lantern" parent="." unique_id=1662208907 instance=ExtResource("5_ooc1m")]
 transform = Transform3D(0.2829102, 0, -0.9591464, 0, 1, 0, 0.9591464, 0, 0.2829102, -0.40256143, 0.6284548, -0.009807467)
