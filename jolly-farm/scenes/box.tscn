@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://bl0s6rq4thly5"]
+
+[ext_resource type="PackedScene" uid="uid://clt527jyln72y" path="res://assets/Box_01.fbx" id="1_ks2v0"]
+[ext_resource type="PackedScene" uid="uid://cx3t1a0behvac" path="res://assets/Crops_Stuff/Crops_Stuff/FBX/Corn.fbx" id="2_c2ln5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1vivr"]
+size = Vector3(2.8164063, 2.4989014, 2.2617798)
+
+[node name="Box_01" unique_id=929857532 instance=ExtResource("1_ks2v0")]
+
+[node name="Area3D" type="Area3D" parent="." index="1" unique_id=1144132367]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=774183762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.140625, 0.7494507, -0.007537842)
+shape = SubResource("BoxShape3D_1vivr")
+
+[node name="Corns" type="Node" parent="." index="2" unique_id=257848939]
+
+[node name="Corn" parent="Corns" index="0" unique_id=1160447489 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6211616, 0.11384493, -0.34856898)
+visible = false
+
+[node name="Corn2" parent="Corns" index="1" unique_id=1886455307 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(0.17443238, 0, 0.98466915, 0, 1, 0, -0.98466915, 0, 0.17443238, -0.6211616, 0.11384493, 0.026526242)
+visible = false
+
+[node name="Corn3" parent="Corns" index="2" unique_id=1487625561 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(0.17443238, 0, 0.98466915, 0, 1, 0, -0.98466915, 0, 0.17443238, 0.6496322, 0.11384493, 0.3502148)
+visible = false
+
+[node name="Corn4" parent="Corns" index="3" unique_id=361033495 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.6496322, 0.11384493, -0.059935242)
+visible = false
+
+[node name="Corn5" parent="Corns" index="4" unique_id=2064215703 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.6496322, 0.11384493, -0.39862683)
+visible = false
+
+[node name="Corn6" parent="Corns" index="5" unique_id=1792712805 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.19798249, 0.11384493, -0.39862683)
+visible = false
+
+[node name="Corn7" parent="Corns" index="6" unique_id=1665254825 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.19798249, 0.11384493, -0.012153178)
+visible = false
+
+[node name="Corn8" parent="Corns" index="7" unique_id=2035378654 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.19798249, 0.11384493, 0.37848344)
+visible = false
+
+[node name="Corn9" parent="Corns" index="8" unique_id=99756868 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.60000014, 0.11384493, 0.37848344)
+visible = false
+
+[node name="Corn10" parent="Corns" index="9" unique_id=387528342 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.21050972, 0.11384493, 0.37848344)
+visible = false
+
+[node name="Corn11" parent="Corns" index="10" unique_id=1618345165 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.21050972, 0.11384493, -0.020322591)
+visible = false
+
+[node name="Corn12" parent="Corns" index="11" unique_id=370956570 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.21050972, 0.11384493, -0.25459346)
+visible = false
+
+[node name="Corn13" parent="Corns" index="12" unique_id=1739313821 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.021613419, 0.26506788, -0.25459346)
+visible = false
+
+[node name="Corn14" parent="Corns" index="13" unique_id=1469902028 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.021613419, 0.31380624, 0.21926707)
+visible = false
+
+[node name="Corn15" parent="Corns" index="14" unique_id=391006876 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.4294333, 0.31380624, 0.21926707)
+visible = false
+
+[node name="Corn16" parent="Corns" index="15" unique_id=2029262969 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.4294333, 0.31380624, -0.12880066)
+visible = false
+
+[node name="Corn17" parent="Corns" index="16" unique_id=1489834105 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.43997175, 0.31380624, -0.12880066)
+visible = false
+
+[node name="Corn18" parent="Corns" index="17" unique_id=957406296 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.43997175, 0.31380624, 0.21174285)
+visible = false
+
+[node name="Corn19" parent="Corns" index="18" unique_id=956496940 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, -0.13631517, 0.52464575, 0.044032663)
+visible = false
+
+[node name="Corn20" parent="Corns" index="19" unique_id=894670614 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0, 1, 0, 0.003690794, 0, -0.9999932, 0.26409724, 0.52464575, 0.044032663)
+visible = false
+
+[node name="Corn21" parent="Corns" index="20" unique_id=544256054 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0.0011151333, 0.9532638, -0.30213708, 0.0035183006, -0.30213913, -0.9532573, 0.49632993, 0.41023457, 0.5185923)
+visible = false
+
+[node name="Corn22" parent="Corns" index="21" unique_id=102084412 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0.0011151333, 0.9532638, -0.30213708, 0.0035183006, -0.30213913, -0.9532573, 0.056871563, 0.41023457, 0.5185923)
+visible = false
+
+[node name="Corn23" parent="Corns" index="22" unique_id=241708809 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0.0011151333, 0.9532638, -0.30213708, 0.0035183006, -0.30213913, -0.9532573, -0.42696157, 0.41023457, 0.5185923)
+visible = false
+
+[node name="Corn24" parent="Corns" index="23" unique_id=1983637037 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0.0011151333, 0.9532638, -0.30213708, 0.0035183006, -0.30213913, -0.9532573, -0.50108314, 0.41023457, -0.33372313)
+visible = false
+
+[node name="Corn25" parent="Corns" index="24" unique_id=136131751 instance=ExtResource("2_c2ln5")]
+transform = Transform3D(-0.9999932, 0, -0.003690794, 0.0011151333, 0.9532638, -0.30213708, 0.0035183006, -0.30213913, -0.9532573, 0.25270635, 0.41023457, -0.33372313)
+visible = false

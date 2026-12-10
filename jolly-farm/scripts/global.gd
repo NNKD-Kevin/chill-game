@@ -8,3 +8,4 @@ signal new_day
 var grown_plants=0
 
 var player_position=Vector3.ZERO
+var player_holding=null

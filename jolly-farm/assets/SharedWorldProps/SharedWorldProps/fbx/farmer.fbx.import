@@ -2097,6 +2097,11 @@ _subresources={
 "slice_99/start_frame": 0,
 "slices/amount": 0
 }
+},
+"nodes": {
+"PATH:Armature/Skeleton3D/farmer": {
+"generate/physics": true
+}
 }
 }
 fbx/importer=0

@@ -61,6 +61,7 @@ var holding_water=false
 @onready var head: Node3D = $Head
 @onready var collider: CollisionShape3D = $Collider
 var holding_item=null
+@onready var names={watering_can:"watering_can",sickle:"sickle",hanging_lantern:"lantern"}
 func _ready() -> void:
 	check_input_mappings()
 	look_rotation.y = rotation.y
@@ -185,8 +186,10 @@ func switch_item_to(item):
 	if holding_item!=item:
 		holding_item=item
 		holding_item.visible=true
+		Global.player_holding=names[item]
 	else:
 		holding_item=null
+		Global.player_holding=null
 	holding_water=holding_item==watering_can
 	if has_water:has_water=holding_water
 	Global.light_on=hanging_lantern.visible

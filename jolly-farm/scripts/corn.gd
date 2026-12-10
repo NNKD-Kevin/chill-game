@@ -21,9 +21,14 @@ func _on_area_3d_body_exited(body: Node3D) -> void:
 		touching=false
 func _input(event: InputEvent) -> void:
 	if touching and farmer.has_water and not watered and stage<2:
-		watered=true
-		farmer.has_water=false
+		#watered=true
+		#farmer.has_water=false
 		grow()
+	elif touching and stage==2 and Global.player_holding=='sickle':
+		for i in stages:
+			i.visible=false
+		stage=-1
+		
 func grow():
 	stage+=1
 	if stage==2:
