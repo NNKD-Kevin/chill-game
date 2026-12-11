@@ -12,7 +12,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	rotation.x+=delta*acceleration
-	#acceleration+=delta
+	#acceleration+=delta*0.5
 	var a=range(180)
 	if int(rad_to_deg(rotation.x))%360 in a:
 		light_energy=0
@@ -21,7 +21,7 @@ func _process(delta: float) -> void:
 			animal.global_position=Vector3(Global.player_x+randi_range(5,10),0.8,Global.player_z+randi_range(5,10))
 			get_parent().add_child(animal)
 			first_born=false
-			print('new night')
+			Global.new_night.emit()
 	else: 
 		light_energy=1
 		if not first_born:

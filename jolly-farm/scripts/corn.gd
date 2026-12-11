@@ -6,6 +6,7 @@ var watered=false
 @onready var corn_big_single: Node3D = $Dirt/CornBig_single
 @onready var stages=[corn_small_single,corn_middle_single,corn_big_single]
 @onready var stage=-1
+
 var touching=false
 var farmer=null
 func _ready() -> void:
@@ -25,9 +26,11 @@ func _input(event: InputEvent) -> void:
 		#farmer.has_water=false
 		grow()
 	elif touching and stage==2 and Global.player_holding=='sickle':
+		Global.corns+=1
 		for i in stages:
 			i.visible=false
 		stage=-1
+		Global.harvest.emit()
 		
 func grow():
 	stage+=1

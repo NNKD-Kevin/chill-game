@@ -2,11 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://clt527jyln72y" path="res://assets/Box_01.fbx" id="1_ks2v0"]
 [ext_resource type="PackedScene" uid="uid://cx3t1a0behvac" path="res://assets/Crops_Stuff/Crops_Stuff/FBX/Corn.fbx" id="2_c2ln5"]
+[ext_resource type="Script" uid="uid://bsdcbq6id1ach" path="res://scripts/box.gd" id="2_telwu"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1vivr"]
 size = Vector3(2.8164063, 2.4989014, 2.2617798)
 
 [node name="Box_01" unique_id=929857532 instance=ExtResource("1_ks2v0")]
+script = ExtResource("2_telwu")
 
 [node name="Area3D" type="Area3D" parent="." index="1" unique_id=1144132367]
 
@@ -14,11 +16,10 @@ size = Vector3(2.8164063, 2.4989014, 2.2617798)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.140625, 0.7494507, -0.007537842)
 shape = SubResource("BoxShape3D_1vivr")
 
-[node name="Corns" type="Node" parent="." index="2" unique_id=257848939]
+[node name="Corns" type="Node3D" parent="." index="2" unique_id=1093028381]
 
 [node name="Corn" parent="Corns" index="0" unique_id=1160447489 instance=ExtResource("2_c2ln5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6211616, 0.11384493, -0.34856898)
-visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6211616, 0.11295962, -0.34856898)
 
 [node name="Corn2" parent="Corns" index="1" unique_id=1886455307 instance=ExtResource("2_c2ln5")]
 transform = Transform3D(0.17443238, 0, 0.98466915, 0, 1, 0, -0.98466915, 0, 0.17443238, -0.6211616, 0.11384493, 0.026526242)
@@ -115,3 +116,5 @@ visible = false
 [node name="Corn25" parent="Corns" index="24" unique_id=136131751 instance=ExtResource("2_c2ln5")]
 transform = Transform3D(-0.9999932, 0, -0.003690794, 0.0011151333, 0.9532638, -0.30213708, 0.0035183006, -0.30213913, -0.9532573, 0.25270635, 0.41023457, -0.33372313)
 visible = false
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

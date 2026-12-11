@@ -51,7 +51,7 @@ var has_water=false
 @export var input_look_up: String='ui_up'
 @export var input_look_down: String='ui_down'
 
-
+var holding_box=null
 var mouse_captured : bool = false
 var look_rotation : Vector2
 var move_speed : float = 0.0

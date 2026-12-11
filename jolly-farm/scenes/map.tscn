@@ -28,6 +28,8 @@
 [ext_resource type="PackedScene" uid="uid://eji8kqbtyudl" path="res://assets/SharedWorldProps/SharedWorldProps/fbx/market_stall.fbx" id="25_30iet"]
 [ext_resource type="Script" uid="uid://fdtb7gr1niv1" path="res://scripts/clock.gd" id="25_mkblt"]
 [ext_resource type="PackedScene" uid="uid://ub6m40q0itnf" path="res://assets/SharedWorldProps/SharedWorldProps/fbx/farmer.fbx" id="26_mkblt"]
+[ext_resource type="Script" uid="uid://c53l302bu5y2e" path="res://scripts/market_stall.gd" id="28_4qxv8"]
+[ext_resource type="PackedScene" uid="uid://bl0s6rq4thly5" path="res://scenes/box.tscn" id="29_6ek7f"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_6k6j1"]
 rayleigh_coefficient = 0.64
@@ -117,6 +119,9 @@ corner_radius_top_left = 5
 corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8vrlf"]
+size = Vector3(2.5126953, 1.7280273, 1)
 
 [node name="Node3D" type="Node3D" unique_id=448322730]
 script = ExtResource("1_mo32q")
@@ -337,9 +342,6 @@ script = ExtResource("17_2cfcp")
 transform = Transform3D(1.3951424, 0, 0, 0, 0.9571686, 0, 0, 0, 0.9571686, -0.20728302, 0.7949829, -0.020029068)
 shape = SubResource("BoxShape3D_1vivr")
 
-[node name="Box_01" parent="." unique_id=740207234 instance=ExtResource("16_p7tei")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.11846, 0.5000005, -6.3280745)
-
 [node name="Box_02" parent="." unique_id=1786552930 instance=ExtResource("16_p7tei")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.819572, 0.5000005, -6.3280745)
 
@@ -460,10 +462,20 @@ offset_transform_enabled = true
 offset_transform_position = Vector2(0, -5)
 theme_override_styles/panel = SubResource("StyleBoxFlat_qbdty")
 
-[node name="farmer" parent="." unique_id=1567895420 instance=ExtResource("26_mkblt")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 54.81605, 0.49999955, -52.016685)
+[node name="market_stall" parent="." unique_id=1618870290 instance=ExtResource("25_30iet")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 54.64444, 0.49999964, -49.096897)
+script = ExtResource("28_4qxv8")
 
-[node name="Skeleton3D" parent="farmer/Armature" parent_id_path=PackedInt32Array(1567895420, 35891829) index="0" unique_id=810520468]
+[node name="Area3D" type="Area3D" parent="market_stall" unique_id=2072023386]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="market_stall/Area3D" unique_id=413154512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15283203, 0.36401367, 1.1688538)
+shape = SubResource("BoxShape3D_8vrlf")
+
+[node name="farmer" parent="market_stall" unique_id=1567895420 instance=ExtResource("26_mkblt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08580589, -4.4703484e-08, -1.4598942)
+
+[node name="Skeleton3D" parent="market_stall/farmer/Armature" parent_id_path=PackedInt32Array(1567895420, 35891829) index="0" unique_id=810520468]
 bones/1/position = Vector3(-4.2279282e-08, 0.10143016, -1.5837243e-07)
 bones/1/rotation = Quaternion(-0.49225888, 0.027953155, 0.030567173, 0.8694628)
 bones/1/scale = Vector3(1, 0.99999994, 0.9999999)
@@ -618,13 +630,15 @@ bones/51/position = Vector3(-9.40503e-09, 0.20931622, -3.3042294e-08)
 bones/51/rotation = Quaternion(8.909773e-08, 0.83622557, -0.4164865, -0.3567434)
 bones/51/scale = Vector3(1.0000002, 1, 1.0000002)
 
-[node name="AnimationPlayer" parent="farmer" index="1" unique_id=580951611]
+[node name="AnimationPlayer" parent="market_stall/farmer" index="1" unique_id=580951611]
 autoplay = &"Armature|idle"
 
-[node name="market_stall" parent="." unique_id=1618870290 instance=ExtResource("25_30iet")]
-transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 54.64444, 0.49999964, -49.096897)
+[node name="Box_01" parent="." unique_id=929857532 instance=ExtResource("29_6ek7f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.179241, 0.49999976, -6.6138644)
 
 [connection signal="body_entered" from="Well/Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_entered" from="market_stall/Area3D" to="market_stall" method="_on_area_3d_body_entered"]
 
 [editable path="Terrain"]
-[editable path="farmer"]
+[editable path="market_stall"]
+[editable path="market_stall/farmer"]
