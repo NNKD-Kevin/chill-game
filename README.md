@@ -15,7 +15,7 @@ Currently I cannot come up with a better name. Stick with this for now
 - P to change perspective (1st person, 2nd person, 3rd person)
 
 ## III. How to play
-- The objective of the game is to gain 100 coins. You do so by selling your corns at the market stall. To grow your crops, watering them every day. Each plant can only be watered once a day and they will need 3 times watering to fully grow. 
+- The objective of the game is to gain 100 coins. You do so by selling your corns at the market stall. To grow your crops, watering them every day. Each plant can only be watered once a day and they will need 3 times watering to fully grow. After your crops are fully grown, harvest them using the sickle. Once crops are harvested, they are sent to the box in front of your barn. Carry the box and sell and the market stall to earn coins, which help you win the game.
 - At night, there will be a wolf lurking in the dark and hunt you. Keep your light source at all costs.
 
 ## IV. AI Disclosure

@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://cp77r3uske6pu" path="res://assets/Pixelout Personal Use Only.ttf" id="1_5bdnp"]
 [ext_resource type="Script" uid="uid://bquxkl6xb4p1f" path="res://scripts/defeat.gd" id="1_ycbao"]
+[ext_resource type="AudioStream" uid="uid://dk0nkdvmeolx2" path="res://assets/slap.wav" id="3_rrsnv"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
 bg_color = Color(0, 0, 0, 1)
@@ -22,6 +23,7 @@ offset_bottom = 647.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_1vivr")
 
 [node name="Label" type="Label" parent="." unique_id=1594625369]
+visible = false
 offset_left = 116.0
 offset_top = 132.0
 offset_right = 837.0
@@ -31,6 +33,7 @@ theme_override_font_sizes/font_size = 50
 text = "You got caught by the wolves"
 
 [node name="Button" type="Button" parent="." unique_id=258770590]
+visible = false
 offset_left = 414.0
 offset_top = 468.0
 offset_right = 698.0
@@ -41,4 +44,10 @@ theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_8vrlf")
 text = "retry"
 
+[node name="Slap" type="AudioStreamPlayer2D" parent="." unique_id=2057977860]
+stream = ExtResource("3_rrsnv")
+
+[node name="Timer" type="Timer" parent="." unique_id=1203245824]
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

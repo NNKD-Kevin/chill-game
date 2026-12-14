@@ -18,7 +18,7 @@ var viewpoint_index=2
 @export var can_jump : bool = true
 @export var can_sprint : bool = false
 @export var can_freefly : bool = false
-var water_left=5
+var water_left=0
 @export_group("Speeds")
 ## Look around rotation speed.
 @export var look_speed : float = 0.002

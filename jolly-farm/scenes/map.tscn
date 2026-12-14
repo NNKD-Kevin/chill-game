@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://bl0s6rq4thly5" path="res://scenes/box.tscn" id="29_6ek7f"]
 [ext_resource type="AudioStream" uid="uid://blhmk7tcw54fh" path="res://assets/coinsound.wav" id="31_mniao"]
 [ext_resource type="AudioStream" uid="uid://b6jnqmdjq5hvn" path="res://assets/whoosh.mp3" id="33_yfm5w"]
+[ext_resource type="AudioStream" uid="uid://b2vgybr1bgciu" path="res://assets/chillmusic.mp3" id="34_081xv"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_6k6j1"]
 rayleigh_coefficient = 0.64
@@ -757,6 +758,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.179241, 0.49999976, -6.613
 
 [node name="Whoosh" type="AudioStreamPlayer3D" parent="." unique_id=183116304]
 stream = ExtResource("33_yfm5w")
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=977137282]
+stream = ExtResource("34_081xv")
+volume_db = 5.0
+autoplay = true
 
 [connection signal="body_entered" from="Well/Area3D" to="." method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="market_stall/Area3D" to="market_stall" method="_on_area_3d_body_entered"]
