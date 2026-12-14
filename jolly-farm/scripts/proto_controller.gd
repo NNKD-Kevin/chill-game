@@ -10,6 +10,7 @@ var viewpoint_index=2
 @onready var sickle: Node3D = $Sickle
 @onready var hanging_lantern: Node3D = $hanging_lantern
 
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 @export var can_move : bool = true
 
@@ -97,6 +98,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		else:
 			disable_freefly()
 func _process(delta: float) -> void:
+	if velocity!=Vector3(0,0,0):
+		animation_player.play('walk')
+	else:
+		animation_player.play('idle')
 	Global.player_x=position.x
 	Global.player_z=position.z
 	var look_input:=Input.get_vector(input_look_left,input_look_right,input_look_up,input_look_down)

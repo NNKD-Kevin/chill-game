@@ -9,13 +9,13 @@ Currently I cannot come up with a better name. Stick with this for now
 - WASD to move
 - 1,2,3 to toggle your 3 given items: Watering can, hoe and lantern
 - Watering can is used to water your crop. You refill it at the well behind the house. Crop can be watered once a day.
-- Hoe has no use for now.
+- Sickle is used to harvest the crops when they're fully grown
 - Lantern is used to create light to see at night and repel wolves.
 - Shift to sprint
 - P to change perspective (1st person, 2nd person, 3rd person)
 
 ## III. How to play
-- The objective of the game is to grow a full field of 25 corn plants. You do so by watering them every day. Each plant can only be watered once a day and they will need 3 times watering to fully grow. 
+- The objective of the game is to gain 100 coins. You do so by selling your corns at the market stall. To grow your crops, watering them every day. Each plant can only be watered once a day and they will need 3 times watering to fully grow. 
 - At night, there will be a wolf lurking in the dark and hunt you. Keep your light source at all costs.
 
 ## IV. AI Disclosure

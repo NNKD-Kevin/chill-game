@@ -31,6 +31,8 @@
 [ext_resource type="Texture2D" uid="uid://dvt0cfbi10m2o" path="res://assets/coin.png" id="27_fq663"]
 [ext_resource type="Script" uid="uid://c53l302bu5y2e" path="res://scripts/market_stall.gd" id="28_4qxv8"]
 [ext_resource type="PackedScene" uid="uid://bl0s6rq4thly5" path="res://scenes/box.tscn" id="29_6ek7f"]
+[ext_resource type="AudioStream" uid="uid://blhmk7tcw54fh" path="res://assets/coinsound.wav" id="31_mniao"]
+[ext_resource type="AudioStream" uid="uid://b6jnqmdjq5hvn" path="res://assets/whoosh.mp3" id="33_yfm5w"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_6k6j1"]
 rayleigh_coefficient = 0.64
@@ -745,8 +747,16 @@ bones/51/scale = Vector3(1.0000002, 1, 1.0000002)
 [node name="AnimationPlayer" parent="market_stall/farmer" index="1" unique_id=580951611]
 autoplay = &"Armature|idle"
 
+[node name="CoinSound" type="AudioStreamPlayer3D" parent="market_stall" unique_id=2105505798]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -27.32222, -0.24999982, 24.548449)
+stream = ExtResource("31_mniao")
+volume_db = 24.0
+
 [node name="Box_01" parent="." unique_id=929857532 instance=ExtResource("29_6ek7f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.179241, 0.49999976, -6.6138644)
+
+[node name="Whoosh" type="AudioStreamPlayer3D" parent="." unique_id=183116304]
+stream = ExtResource("33_yfm5w")
 
 [connection signal="body_entered" from="Well/Area3D" to="." method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="market_stall/Area3D" to="market_stall" method="_on_area_3d_body_entered"]
