@@ -17,7 +17,7 @@ var viewpoint_index=2
 @export var can_jump : bool = true
 @export var can_sprint : bool = false
 @export var can_freefly : bool = false
-var has_water=false
+var water_left=5
 @export_group("Speeds")
 ## Look around rotation speed.
 @export var look_speed : float = 0.002
@@ -191,7 +191,8 @@ func switch_item_to(item):
 		holding_item=null
 		Global.player_holding=null
 	holding_water=holding_item==watering_can
-	if has_water:has_water=holding_water
+	if not holding_water:
+		water_left=0
 	Global.light_on=hanging_lantern.visible
 ## Checks if some Input Actions haven't been created.
 ## Disables functionality accordingly.

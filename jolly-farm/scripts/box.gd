@@ -13,7 +13,7 @@ func _process(delta: float) -> void:
 	if attached:
 		var forward := Vector3.FORWARD.rotated(Vector3.UP, play.global_rotation.y)
 		global_position = play.global_position + forward * 1 + Vector3(0, 1, 0)
-		global_rotation.y=play.global_rotation.y
+		global_rotation.y=play.global_rotation.y	
 
 func update():
 	print(Global.corns)

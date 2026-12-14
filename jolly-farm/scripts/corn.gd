@@ -21,9 +21,9 @@ func _on_area_3d_body_exited(body: Node3D) -> void:
 	if body is player:
 		touching=false
 func _input(event: InputEvent) -> void:
-	if touching and farmer.has_water and not watered and stage<2:
+	if touching and farmer.water_left>0 and not watered and stage<2:
 		#watered=true
-		#farmer.has_water=false
+		farmer.water_left-=1
 		grow()
 	elif touching and stage==2 and Global.player_holding=='sickle':
 		Global.corns+=1
@@ -34,11 +34,6 @@ func _input(event: InputEvent) -> void:
 		
 func grow():
 	stage+=1
-	if stage==2:
-		Global.grown_plants+=1
-	if Global.grown_plants>24:
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-		get_tree().change_scene_to_file("res://scenes/victory.tscn")
 	for i in stages:
 		i.visible=false
 	stages[stage].visible=true
